@@ -129,7 +129,7 @@ This contains the name of an item, and a button to delete it.
 ## Attributes
 
 |Attribute|Required|Default|Explanation|Example|
-|---|---|---|---|
+|---|---|---|---|---|
 |`item`|Yes||Item text|`'Meditation'`|
 |`dialog-cancel`|No|`'Cancel'`|Dialog's cancel button text|`'No'`|
 |`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button text|`'Delete'`|
