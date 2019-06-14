@@ -38,10 +38,10 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`title`|Yes|Title text|Delete?|
-|`body`|Yes|Body text|This will delete the category Meditation.|
-|`cancel`|Yes|Cancel button text|Cancel|
-|`confirm`|Yes|Confirm button text|Delete|
+|`title`|Yes|Title text|`'Delete?'`|
+|`body`|Yes|Body text|`'This will delete the category Meditation.'`|
+|`cancel`|Yes|Cancel button text|`'Cancel'`|
+|`confirm`|Yes|Confirm button text|`'Delete'`|
 
 ## `id`s
 
@@ -90,7 +90,7 @@ This can be used when only a dismiss message button is required for a dialog's b
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`message`|Yes|Message text|Please enter a category name.|
+|`message`|Yes|Message text|`'Please enter a category name.'`|
 
 ## `id`s
 
@@ -128,9 +128,13 @@ This contains the name of an item, and a button to delete it.
 
 ## Attributes
 
-|Attribute|Required|Explanation|Example|
+|Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|
-|`item`|Yes|Item text|Meditation|
+|`item`|Yes||Item text|`'Meditation'`|
+|`dialog-cancel`|No|`'Cancel'`|Dialog's cancel button text|`'No'`|
+|`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button text|`'Delete'`|
+|`dialog-title`|Yes||Dialog's title text|`'Delete?'`|
+|`dialog-body`|Yes||Dialog's body text|`'This will delete the category Meditation.'`|
 
 ## `id`s
 
