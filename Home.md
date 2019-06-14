@@ -1,8 +1,5 @@
 - [JavaScript](https://github.com/neelkamath/duo-ludio/wiki/Home/JavaScript)
-
-# Favicon
-
-The favicon is generated from [favicon.io](https://favicon.io/favicon-generator/). Only the Apple touch icon is used, by renaming it to `favicon.png`, and storing it in the `src` directory. Styling is dictated by [Vaadin's Material Design specs](https://cdn.vaadin.com/vaadin-material-styles/1.2.0/demo/index.html). Since the web app uses the default Vaadin material theme, the font family is Roboto, the text color is `#6200ee`, and the background color is `#fff`.
+- [Favicon](https://github.com/neelkamath/duo-ludio/wiki/Favicon)
 
 # Storage
 
