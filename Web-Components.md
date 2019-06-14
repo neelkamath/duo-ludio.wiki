@@ -81,3 +81,28 @@ document.querySelector('#delete-photo').addEventListener('click', () => {
     root.querySelector('#confirm').addEventListener('click', () => dialog.opened = false);
 });
 ```
+
+# `ok-dialog`
+
+This can be used when only a dismiss message button is required for a dialog's body. It is meant to serve as the body of a `vaadin-dialog` when rendered. 
+
+## Attributes
+
+|Attribute|Required|Explanation|Example|
+|---|---|---|---|
+|`message`|Yes|Message text|Please enter a category name.|
+
+## `id`s
+
+|`id`|Explanation|
+|---|---|
+|`message`|Message body|
+|`ok`|Dismiss button|
+
+## Example
+
+### HTML
+
+```html
+
+```
