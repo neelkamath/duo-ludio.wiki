@@ -2,11 +2,11 @@ This project uses the free Material Design version of [Vaadin Components](https:
 
 # `add-category`
 
-This contains a text field for the user to enter the name of a category they'd like to add, along with a button which adds it.
+This contains a text field for the user to enter the name of a category they'd like to add, and a button meant to add it.
 
 ## `id`s
 
-|ID|Explanation|
+|`id`|Explanation|
 |---|---|
 |`name`|The text field|
 |`add`|The button|
@@ -38,14 +38,14 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|---|
-|`title`|Yes|Title|Delete?|
-|`body`|Yes|Body|This will delete the category Meditation.|
+|`title`|Yes|Title text|Delete?|
+|`body`|Yes|Body text|This will delete the category Meditation.|
 |`cancel`|Yes|Cancel button text|Cancel|
 |`confirm`|Yes|Confirm button text|Delete|
 
 ## `id`s
 
-|ID|Explanation|
+|`id`|Explanation|
 |---|---|
 |`title`|Dialog title|
 |`body`|Dialog body|
