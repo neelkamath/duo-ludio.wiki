@@ -1,6 +1,4 @@
-# JavaScript
-
-The underscore convention is used to denote private things in `class`es (e.g., `foo() {}` is public but `_bar() {}` is private).
+- [JavaScript](https://github.com/neelkamath/duo-ludio/wiki/Home/JavaScript)
 
 # Favicon
 
