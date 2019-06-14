@@ -2,14 +2,7 @@
 - [Favicon](https://github.com/neelkamath/duo-ludio/wiki/Favicon)
 - [Storage](https://github.com/neelkamath/duo-ludio/wiki/Storage)
 - [Binaural Beats](https://github.com/neelkamath/duo-ludio/wiki/Binaural-Beats)
-
-# Binaural Beats
-
-The binaural beats used are from the [v2.0.2](https://github.com/neelkamath/binaural-beats-dataset/releases/tag/v2.0.2) release of the Binaural Beats Dataset. The `src` directory from the dataset is saved as `src/binaural_beats` in this repo.
-
-# UI
-
-This project is based on Material design.
+- [UI](https://github.com/neelkamath/duo-ludio/wiki/UI)
 
 # CSS
 
