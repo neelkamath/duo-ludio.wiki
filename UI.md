@@ -1,1 +1,1 @@
-This project is based on Material design.
+The Material Design spec is not to be followed strictly, but as a guideline.
