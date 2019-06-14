@@ -1,14 +1,7 @@
-`localStorage` is used to persist data. Each of the following headings are items present in `localStorage`.
-
-## `categories`
-
-This is a JSON object serialized as a `String`. Each key is the name of a category, and each value is an `array` of `string`s. Each `string` in the `array` denotes the name of a track present in `src/binaural_beats/tracks`.
-
-### Example
-
+`localStorage` is used to persist data. It contains a single item, `categories`, which contains the user's binaural beats collection. Each key is the name of a category (e.g., `Meditation`). Each value is an `array` of `string`s which are track names. Track names correspond to tracks in the directory `src/binaural_beats/tracks`. An example is shown below.
 ```json
 {
-  "meditation": [
+  "Meditation": [
     "Theta_6_Hz_Isochronic_Pulses.mp3"
   ]
 }
