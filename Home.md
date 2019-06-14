@@ -1,4 +1,5 @@
 - [Binaural Beats](https://github.com/neelkamath/duo-ludio/wiki/Binaural-Beats)
+- [Continuous Delivery](https://github.com/neelkamath/duo-ludio/wiki/Continuous-Deployment)
 - [CSS](https://github.com/neelkamath/duo-ludio/wiki/CSS)
 - [Favicon](https://github.com/neelkamath/duo-ludio/wiki/Favicon)
 - [JavaScript](https://github.com/neelkamath/duo-ludio/wiki/Home/JavaScript)
