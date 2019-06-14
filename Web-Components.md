@@ -1,4 +1,4 @@
-This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Each of the following headings document custom web components (corresponding "`id`s" subheadings refer to the HTML `id` of the respective element in the web component).
+This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. Each of the following headings document custom web components (corresponding "`id`s" subheadings refer to the HTML `id` of the respective element in the web component).
 
 # `add-category`
 
@@ -104,5 +104,20 @@ This can be used when only a dismiss message button is required for a dialog's b
 ### HTML
 
 ```html
+<vaadin-dialog id="my-dialog"></vaadin-dialog>
+<vaadin-button id="my-button">Submit name</vaadin-button>
+```
 
+### JavaScript
+
+```js
+document.querySelector('#my-button').addEventListener('click', () => {
+    let dialog = document.querySelector('#my-dialog');
+    dialog.renderer = (root) => root.innerHTML = `
+        <ok-dialog id="my-ok-dialog" message="Please enter your name."></ok-dialog>
+    `;
+    dialog.opened = true;
+    let root = document.querySelector('#my-ok-dialog').shadowRoot;
+    root.querySelector('#ok').addEventListener('click', () => dialog.opened = false);
+});
 ```
