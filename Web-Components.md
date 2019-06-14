@@ -1,0 +1,83 @@
+This project uses the free material design version of [Vaadin Components](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Each of the following headings document custom web components (corresponding "`id`s" subheadings refer to the HTML `id` of the respective element in the web component).
+
+## `add-category`
+
+This contains a text field for the user to enter the name of a category they'd like to add, along with a button which adds it.
+
+### `id`s
+
+|ID|Explanation|
+|---|---|
+|`name`|The text field|
+|`add`|The button|
+
+### Example
+
+#### HTML
+
+```html
+<add-category id="new-category"></add-category>
+```
+
+#### JavaScript
+
+```js
+let root = document.querySelector('#new-category').shadowRoot;
+root.querySelector('#add').addEventListener('click', () => {
+    let textField = root.querySelector('#name');
+    console.log(textField.value);
+    textField.value = '';
+});
+```
+
+## `confirm-dialog`
+
+Since Vaadin's confirm dialog component isn't free, a custom web component was created to serve the same purpose. This component is meant to be used as the root HTML of a `vaadin-dialog` when rendered.
+
+### Attributes
+
+|Attribute|Required|Explanation|Example|
+|---|---|---|---|---|
+|`title`|Yes|Title|Delete?|
+|`body`|Yes|Body|This will delete the category Meditation.|
+|`cancel`|Yes|Cancel button text|Cancel|
+|`confirm`|Yes|Confirm button text|Delete|
+
+### `id`s
+
+|ID|Explanation|
+|---|---|
+|`title`|Dialog title|
+|`body`|Dialog body|
+|`cancel`|Cancel button|
+|`confirm`|Confirm button|
+
+### Example
+
+#### HTML
+
+```html
+<vaadin-dialog id="delete-photo-dialog" no-close-on-esc no-close-on-outside-click></vaadin-dialog>
+<vaadin-button id="delete-photo">Delete photo</vaadin-button>
+```
+
+#### JavaScript
+
+```js
+document.querySelector('#delete-photo').addEventListener('click', () => {
+    let dialog = document.querySelector('#delete-photo-dialog');
+    dialog.renderer = (root) => root.innerHTML = `
+        <confirm-dialog 
+            id="photo-confirm-dialog"
+            title="Delete?" 
+            body="This will permanently delete the photo."
+            cancel="Cancel" 
+            confirm="Delete" 
+        ></confirm-dialog>
+    `;
+    dialog.opened = true;
+    let root = document.querySelector('#photo-confirm-dialog').shadowRoot;
+    root.querySelector('#cancel').addEventListener('click', () => dialog.opened = false);
+    root.querySelector('#confirm').addEventListener('click', () => dialog.opened = false);
+});
+```
