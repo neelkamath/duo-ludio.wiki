@@ -1,6 +1,7 @@
 - [JavaScript](https://github.com/neelkamath/duo-ludio/wiki/Home/JavaScript)
 - [Favicon](https://github.com/neelkamath/duo-ludio/wiki/Favicon)
 - [Storage](https://github.com/neelkamath/duo-ludio/wiki/Storage)
+- [Binaural Beats](https://github.com/neelkamath/duo-ludio/wiki/Binaural-Beats)
 
 # Binaural Beats
 
