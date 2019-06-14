@@ -37,7 +37,7 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 ## Attributes
 
 |Attribute|Required|Explanation|Example|
-|---|---|---|---|---|
+|---|---|---|---|
 |`title`|Yes|Title text|Delete?|
 |`body`|Yes|Body text|This will delete the category Meditation.|
 |`cancel`|Yes|Cancel button text|Cancel|
