@@ -121,3 +121,47 @@ document.querySelector('#my-button').addEventListener('click', () => {
     root.querySelector('#ok').addEventListener('click', () => dialog.opened = false);
 });
 ```
+
+# `item-editor`
+
+This contains the name of an item, and a button to delete it.
+
+## Attributes
+
+|Attribute|Required|Explanation|Example|
+|---|---|---|---|
+|`item`|Yes|Item text|Meditation|
+
+## `id`s
+
+|`id`|Explanation|
+|---|---|
+|`dialog`|The dialog|
+|`delete`|The button|
+|`item`|The text|
+
+## Example
+
+### HTML
+
+```html
+<item-editor
+        id="meditation-item"
+        item="Meditation"
+        dialog-title="Delete?"
+        dialog-body="This will delete the category Meditation."
+        dialog-confirm="Delete"
+></item-editor>
+```
+
+### JavaScript
+
+```js
+let itemShadow = document.querySelector('#meditation-item').shadowRoot;
+itemShadow.querySelector('#delete').addEventListener('click', () => {
+    let dialog = itemShadow.querySelector('#dialog');
+    let shadow = document.querySelector('#confirm-dialog').shadowRoot;
+    shadow.querySelector('#cancel').addEventListener('click', () => dialog.opened = false);
+    shadow.querySelector('#confirm').addEventListener('click', () => dialog.opened = false);
+});
+```
