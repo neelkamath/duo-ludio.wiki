@@ -222,7 +222,7 @@ This contains strong text as a title, and an HTML body.
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
 |`title`|Yes|Title text|`'Effects'`|
-|`body`|Yes|Body HTML|`'<ul>${track['effects'].map((effect) => `<li>${effect}</li>`).join('')}</ul>'`|
+|`body`|Yes|Body HTML|`<ul><li>Focusing</li></ul>`|
 
 ## `id`s
 
