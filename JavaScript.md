@@ -1,7 +1,5 @@
 The underscore convention is used to denote private things in `class`es (e.g., `foo() {}` is public but `_bar() {}` is private).
 
-All JavaScript files are stored in `src/js/`.
-
 |Path|Purpose|
 |---|---|
 |`src/js/categories_tab/`|Implementation of the Categories tab|
