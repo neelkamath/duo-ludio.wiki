@@ -171,3 +171,44 @@ itemShadow.querySelector('#delete').addEventListener('click', () => {
     shadow.querySelector('#confirm').addEventListener('click', () => dialog.opened = false);
 });
 ```
+
+# `wave-details`
+
+This contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's frequency range, explanation, and benefits.
+
+## Attributes
+
+|Attribute|Required|Explanation|Example|
+|---|---|---|---|
+|`min-frequency`|Yes|Minimum frequency of wave in Hz|`'8'`|
+|`max-frequency`|Yes|Maximum frequency of wave in Hz|`'12'`|
+|`explanation`|Yes|Text which can contain escaped HTML characters explaining what the wave does|`'This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!'`|
+
+## `id`s
+
+|`id`|Explanation|
+|---|---|
+|`details`|Expandable item|
+|`min-frequency`|Contains minimum frequency|
+|`max-frequency`|Contains maximum frequency|
+|`explanation`|Contains the explanation|
+|`benefits`|Unordered list listing benefits|
+
+## Example
+
+### HTML
+
+```html
+<wave-details
+        explanation="This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!"
+        id="alpha"
+        max-frequency="12"
+        min-frequency="8"
+></wave-details>
+```
+
+### JavaScript
+
+```js
+document.querySelector('#alpha').shadowRoot.querySelector('#benefits').innerHTML = `<li>Peak performance</li>`;
+```
