@@ -192,7 +192,8 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 |`min-frequency`|Contains minimum frequency|
 |`max-frequency`|Contains maximum frequency|
 |`explanation`|Contains the explanation|
-|`benefits`|Unordered list listing benefits|
+|`benefits`|Benefits container|
+|`benefits-item`|Benefits item|
 
 ## Example
 
@@ -210,7 +211,9 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 ### JavaScript
 
 ```js
-document.querySelector('#alpha').shadowRoot.querySelector('#benefits').innerHTML = `<li>Peak performance</li>`;
+let alphaShadow = document.querySelector('#alpha').shadowRoot;
+let itemShadow = alphaShadow.querySelector('#benefits-item').shadowRoot;
+itemShadow.querySelector('#body').innerHTML = `<li>Peak performance</li>`;
 ```
 
 # `titled-item`
