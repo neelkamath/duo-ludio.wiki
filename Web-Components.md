@@ -212,3 +212,32 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 ```js
 document.querySelector('#alpha').shadowRoot.querySelector('#benefits').innerHTML = `<li>Peak performance</li>`;
 ```
+
+# `titled-item`
+
+This contains strong text as a title, and an HTML body.
+
+## Attributes
+
+|Attribute|Required|Explanation|Example|
+|---|---|---|---|
+|`title`|Yes|Title text|`'Effects'`|
+|`body`|Yes|Body HTML|`'<ul>${track['effects'].map((effect) => `<li>${effect}</li>`).join('')}</ul>'`|
+
+## `id`s
+
+|`id`|Explanation|
+|---|---|
+|`title`|The title|
+|`body`|The body|
+
+## Example
+
+### HTML
+
+```html
+<titled-item
+        title="Effects"
+        body="<ul><li>Focusing</li><li>Vitality</li></ul>"
+></titled-item>
+```
