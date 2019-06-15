@@ -1,1 +1,0 @@
-The Material Design spec is not to be followed strictly, but as a guideline.
