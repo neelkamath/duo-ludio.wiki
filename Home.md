@@ -4,5 +4,4 @@
 - [Favicon](https://github.com/neelkamath/duo-ludio/wiki/Favicon)
 - [JavaScript](https://github.com/neelkamath/duo-ludio/wiki/Home/JavaScript)
 - [Storage](https://github.com/neelkamath/duo-ludio/wiki/Storage)
-- [UI](https://github.com/neelkamath/duo-ludio/wiki/UI)
 - [Web Components](https://github.com/neelkamath/duo-ludio/wiki/Web-Components)
