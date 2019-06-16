@@ -1,5 +1,35 @@
 This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). You can view Vaadin's docs [here](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. 
 
+# `dialog-button`
+
+This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well.
+
+## Attributes
+
+|Attribute|Required|Explanation|Example|
+|---|---|---|---|
+|`text`|Yes|Button text|`'OK'`|
+
+## Members
+
+|Name|Data type|Explanation|
+|---|---|---|
+|`button`|`vaadin-button`|Button|
+
+## Example
+
+### HTML
+
+```html
+<dialog-button text="OK" id="button"></dialog-button>
+```
+
+### JavaScript
+
+```js
+document.querySelector('#button').button.addEventListener('click', () => console.log('Clicked'));
+```
+
 # `add-item`
 
 This contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
