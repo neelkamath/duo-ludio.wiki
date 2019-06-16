@@ -163,7 +163,7 @@ document.querySelector('#submit').addEventListener('click', () => {
 
 # `wave-details`
 
-This contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's range, explanation, and benefits.
+This contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's range, explanation, and benefits. The benefits will have to be added via JavaScript using the member `benefits`.
 
 ## Attributes
 
