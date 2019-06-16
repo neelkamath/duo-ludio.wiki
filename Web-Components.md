@@ -163,7 +163,7 @@ document.querySelector('#submit').addEventListener('click', () => {
 
 # `wave-details`
 
-This contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's frequency range, explanation, and benefits.
+This contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's range, explanation, and benefits.
 
 ## Attributes
 
@@ -189,9 +189,7 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 ### JavaScript
 
 ```js
-let alphaShadow = document.querySelector('#alpha').shadowRoot;
-let itemShadow = alphaShadow.querySelector('#benefits-item').shadowRoot;
-itemShadow.querySelector('#body').innerHTML = `<li>Peak performance</li>`;
+document.querySelector('#alpha').benefits.innerHTML = `<li>Peak performance</li>`;
 ```
 
 # `titled-item`
@@ -204,6 +202,12 @@ This contains strong text as a title, and an HTML body.
 |---|---|---|---|
 |`title`|Yes|Title text|`'Effects'`|
 |`body`|Yes|Body HTML|`<ul><li>Focusing</li></ul>`|
+
+## Members
+
+|Name|Data type|Explanation|
+|---|---|---|
+|`body`|`div`|Body|
 
 ## Example
 
