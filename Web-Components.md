@@ -15,11 +15,10 @@ This contains a text field for the user to enter the name of a category they'd l
 ### JavaScript
 
 ```js
-let root = document.querySelector('#new-category').shadowRoot;
-root.querySelector('#add').addEventListener('click', () => {
-    let textField = root.querySelector('#name');
-    console.log(textField.value);
-    textField.value = '';
+let adder = document.querySelector('#new-category');
+adder.button.addEventListener('click', () => {
+    console.log(adder.field.value);
+    adder.field.value = '';
 });
 ```
 
