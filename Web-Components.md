@@ -133,26 +133,31 @@ This can be used when only a dismiss message button is required for a dialog's b
 |---|---|---|---|
 |`message`|Yes|Message text|`'Please enter a category name.'`|
 
+## Members
+
+|Name|Data type|Explanation|
+|---|---|---|
+|`button`|`vaadin-button`|OK button|
+
 ## Example
 
 ### HTML
 
 ```html
-<vaadin-dialog id="my-dialog"></vaadin-dialog>
-<vaadin-button id="my-button">Submit name</vaadin-button>
+<vaadin-dialog id="dialog"></vaadin-dialog>
+<vaadin-button id="submit">Submit</vaadin-button>
 ```
 
 ### JavaScript
 
 ```js
-document.querySelector('#my-button').addEventListener('click', () => {
-    let dialog = document.querySelector('#my-dialog');
+document.querySelector('#submit').addEventListener('click', () => {
+    let dialog = document.querySelector('#dialog');
     dialog.renderer = (root) => root.innerHTML = `
-        <ok-dialog id="my-ok-dialog" message="Please enter your name."></ok-dialog>
+        <ok-dialog id="ok-dialog" message="Please enter your name."></ok-dialog>
     `;
     dialog.opened = true;
-    let root = document.querySelector('#my-ok-dialog').shadowRoot;
-    root.querySelector('#ok').addEventListener('click', () => dialog.opened = false);
+    document.querySelector('#ok-dialog').button.addEventListener('click', () => dialog.opened = false);
 });
 ```
 
