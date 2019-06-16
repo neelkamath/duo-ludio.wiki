@@ -1,21 +1,28 @@
 This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. 
 
-# `add-category`
+# `add-item`
 
-This contains a text field for the user to enter the name of a category they'd like to add, and a button meant to add it.
+This contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
+
+## Members
+
+|Name|Data type|Explanation|
+|---|---|---|
+|`field`|`vaadin-text-field`|The text field containing the item's name|
+|`button`|`vaadin-button`|The button, which when clicked, signifies that the item is to be added|
 
 ## Example
 
 ### HTML
 
 ```html
-<add-category id="new-category"></add-category>
+<add-item id="new-item"></add-item>
 ```
 
 ### JavaScript
 
 ```js
-let adder = document.querySelector('#new-category');
+let adder = document.querySelector('#new-item');
 adder.button.addEventListener('click', () => {
     console.log(adder.field.value);
     adder.field.value = '';
