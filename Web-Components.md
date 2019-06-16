@@ -1,4 +1,4 @@
-This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. 
+This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). You can view Vaadin's docs [here](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. 
 
 # `add-item`
 
@@ -80,7 +80,7 @@ document.querySelector('#delete-photo').addEventListener('click', () => {
 
 # `item-editor`
 
-This contains the name of an item, and a button to delete it.
+This contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked.
 
 ## Attributes
 
@@ -91,6 +91,14 @@ This contains the name of an item, and a button to delete it.
 |`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button text|`'Delete'`|
 |`dialog-title`|Yes||Dialog's title text|`'Delete?'`|
 |`dialog-body`|Yes||Dialog's body text|`'This will delete the category Meditation.'`|
+
+## Members
+
+|Name|Data type|Explanation|
+|---|---|---|
+|`delete`|`vaadin-button`|Delete button; triggers the opening of the dialog containing the cancel and confirm buttons|
+|`cancel`|`vaadin-button`|Cancel button|
+|`confirm`|`vaadin-button`|Confirm button|
 
 ## Example
 
@@ -109,12 +117,9 @@ This contains the name of an item, and a button to delete it.
 ### JavaScript
 
 ```js
-let itemShadow = document.querySelector('#meditation-item').shadowRoot;
-itemShadow.querySelector('#delete').addEventListener('click', () => {
-    let dialog = itemShadow.querySelector('#dialog');
-    let shadow = document.querySelector('#confirm-dialog').shadowRoot;
-    shadow.querySelector('#cancel').addEventListener('click', () => dialog.opened = false);
-    shadow.querySelector('#confirm').addEventListener('click', () => dialog.opened = false);
+let editor = document.querySelector('#meditation-item');
+editor.delete.addEventListener('click', () => {
+    editor.confirm.addEventListener('click', () => localStorage.removeItem('meditation'));
 });
 ```
 
