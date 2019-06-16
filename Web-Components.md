@@ -2,7 +2,7 @@ This project uses the free Material Design version of [Vaadin Components](https:
 
 # `dialog-button`
 
-This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well.
+This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. If you're using multiple `dialog-button`s next to each other, you'll have to order them in reverse (i.e., list the leftmost buttons towards the end).
 
 ## Attributes
 
