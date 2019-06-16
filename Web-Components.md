@@ -1,17 +1,8 @@
 This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. 
 
-Each of the following headings document custom web components (corresponding "`id`s" subheadings refer to the HTML `id` of the respective element in the web component).
-
 # `add-category`
 
 This contains a text field for the user to enter the name of a category they'd like to add, and a button meant to add it.
-
-## `id`s
-
-|`id`|Explanation|
-|---|---|
-|`name`|The text field|
-|`add`|The button|
 
 ## Example
 
@@ -44,15 +35,6 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 |`body`|Yes||Body text|`'This will delete the category Meditation.'`|
 |`cancel`|No|`'Cancel'`|Cancel button text|`'Cancel'`|
 |`confirm`|No|`'Confirm'`|Confirm button text|`'Delete'`|
-
-## `id`s
-
-|`id`|Explanation|
-|---|---|
-|`title`|Dialog title|
-|`body`|Dialog body|
-|`cancel`|Cancel button|
-|`confirm`|Confirm button|
 
 ## Example
 
@@ -94,13 +76,6 @@ This can be used when only a dismiss message button is required for a dialog's b
 |---|---|---|---|
 |`message`|Yes|Message text|`'Please enter a category name.'`|
 
-## `id`s
-
-|`id`|Explanation|
-|---|---|
-|`message`|Message body|
-|`ok`|Dismiss button|
-
 ## Example
 
 ### HTML
@@ -137,14 +112,6 @@ This contains the name of an item, and a button to delete it.
 |`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button text|`'Delete'`|
 |`dialog-title`|Yes||Dialog's title text|`'Delete?'`|
 |`dialog-body`|Yes||Dialog's body text|`'This will delete the category Meditation.'`|
-
-## `id`s
-
-|`id`|Explanation|
-|---|---|
-|`dialog`|The dialog|
-|`delete`|The button|
-|`item`|The text|
 
 ## Example
 
@@ -184,17 +151,6 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 |`max-frequency`|Yes|Maximum frequency of wave in Hz|`'12'`|
 |`explanation`|Yes|Text which can contain escaped HTML characters explaining what the wave does|`'This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!'`|
 
-## `id`s
-
-|`id`|Explanation|
-|---|---|
-|`details`|Expandable item|
-|`min-frequency`|Contains minimum frequency|
-|`max-frequency`|Contains maximum frequency|
-|`explanation`|Contains the explanation|
-|`benefits`|Benefits container|
-|`benefits-item`|Benefits item|
-
 ## Example
 
 ### HTML
@@ -226,13 +182,6 @@ This contains strong text as a title, and an HTML body.
 |---|---|---|---|
 |`title`|Yes|Title text|`'Effects'`|
 |`body`|Yes|Body HTML|`<ul><li>Focusing</li></ul>`|
-
-## `id`s
-
-|`id`|Explanation|
-|---|---|
-|`title`|The title|
-|`body`|The body|
 
 ## Example
 
