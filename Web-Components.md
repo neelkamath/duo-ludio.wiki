@@ -8,7 +8,7 @@ This contains a text field for the user to enter the name of an item they'd like
 
 |Name|Data type|Explanation|
 |---|---|---|
-|`field`|`vaadin-text-field`|The text field containing the item's name|
+|`field`|`vaadin-text-field`|Text field containing the item's name|
 |`button`|`vaadin-button`|The button, which when clicked, signifies that the item is to be added|
 
 ## Example
@@ -42,6 +42,13 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 |`cancel`|No|`'Cancel'`|Cancel button text|`'Cancel'`|
 |`confirm`|No|`'Confirm'`|Confirm button text|`'Delete'`|
 
+## Members
+
+|Name|Data type|Explanation|
+|---|---|---|
+|`cancel`|`vaadin-button`|Cancel button|
+|`confirm`|`vaadin-button`|Confirm button|
+
 ## Example
 
 ### HTML
@@ -61,14 +68,13 @@ document.querySelector('#delete-photo').addEventListener('click', () => {
             id="photo-confirm-dialog"
             title="Delete?" 
             body="This will permanently delete the photo."
-            cancel="Cancel" 
             confirm="Delete" 
         ></confirm-dialog>
     `;
     dialog.opened = true;
-    let root = document.querySelector('#photo-confirm-dialog').shadowRoot;
-    root.querySelector('#cancel').addEventListener('click', () => dialog.opened = false);
-    root.querySelector('#confirm').addEventListener('click', () => dialog.opened = false);
+    let confirmDialog = document.querySelector('#photo-confirm-dialog');
+    confirmDialog.cancel.addEventListener('click', () => dialog.opened = false);
+    confirmDialog.confirm.addEventListener('click', () => dialog.opened = false);
 });
 ```
 
