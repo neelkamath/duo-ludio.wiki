@@ -78,39 +78,6 @@ document.querySelector('#delete-photo').addEventListener('click', () => {
 });
 ```
 
-# `ok-dialog`
-
-This can be used when only a dismiss message button is required for a dialog's body. It is meant to serve as the body of a `vaadin-dialog` when rendered. 
-
-## Attributes
-
-|Attribute|Required|Explanation|Example|
-|---|---|---|---|
-|`message`|Yes|Message text|`'Please enter a category name.'`|
-
-## Example
-
-### HTML
-
-```html
-<vaadin-dialog id="my-dialog"></vaadin-dialog>
-<vaadin-button id="my-button">Submit name</vaadin-button>
-```
-
-### JavaScript
-
-```js
-document.querySelector('#my-button').addEventListener('click', () => {
-    let dialog = document.querySelector('#my-dialog');
-    dialog.renderer = (root) => root.innerHTML = `
-        <ok-dialog id="my-ok-dialog" message="Please enter your name."></ok-dialog>
-    `;
-    dialog.opened = true;
-    let root = document.querySelector('#my-ok-dialog').shadowRoot;
-    root.querySelector('#ok').addEventListener('click', () => dialog.opened = false);
-});
-```
-
 # `item-editor`
 
 This contains the name of an item, and a button to delete it.
@@ -148,6 +115,39 @@ itemShadow.querySelector('#delete').addEventListener('click', () => {
     let shadow = document.querySelector('#confirm-dialog').shadowRoot;
     shadow.querySelector('#cancel').addEventListener('click', () => dialog.opened = false);
     shadow.querySelector('#confirm').addEventListener('click', () => dialog.opened = false);
+});
+```
+
+# `ok-dialog`
+
+This can be used when only a dismiss message button is required for a dialog's body. It is meant to serve as the body of a `vaadin-dialog` when rendered. 
+
+## Attributes
+
+|Attribute|Required|Explanation|Example|
+|---|---|---|---|
+|`message`|Yes|Message text|`'Please enter a category name.'`|
+
+## Example
+
+### HTML
+
+```html
+<vaadin-dialog id="my-dialog"></vaadin-dialog>
+<vaadin-button id="my-button">Submit name</vaadin-button>
+```
+
+### JavaScript
+
+```js
+document.querySelector('#my-button').addEventListener('click', () => {
+    let dialog = document.querySelector('#my-dialog');
+    dialog.renderer = (root) => root.innerHTML = `
+        <ok-dialog id="my-ok-dialog" message="Please enter your name."></ok-dialog>
+    `;
+    dialog.opened = true;
+    let root = document.querySelector('#my-ok-dialog').shadowRoot;
+    root.querySelector('#ok').addEventListener('click', () => dialog.opened = false);
 });
 ```
 
