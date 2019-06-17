@@ -3,41 +3,7 @@ This project uses the free Material Design version of [Vaadin Components](https:
 - [`add-item`](https://github.com/neelkamath/duo-ludio/wiki/Add-Item)
 - [`confirm-dialog`](https://github.com/neelkamath/duo-ludio/wiki/Confirm-Dialog)
 - [`item-editor`](https://github.com/neelkamath/duo-ludio/wiki/Item-Editor)
-
-# `ok-dialog`
-
-This is for dialogs requiring only a dismiss button.
-
-## Attributes
-
-|Attribute|Required|Explanation|Example|
-|---|---|---|---|
-|`aria-label`|No|ARIA label|`'Invalid category name'`|
-
-## Member Functions
-
-### `render()`
-
-This renders the dialog.
-
-|Parameter|Data type|Explanation|Example|
-|---|---|---|---|
-|`message`|`String`|Message HTML|`'Please enter a category name'`|
-
-## Example
-
-```html
-<ok-dialog id="dialog"></ok-dialog>
-<vaadin-text-field id="field"></vaadin-text-field>
-<vaadin-button id="submit">Submit</vaadin-button>
-<script>
-    document.querySelector('#submit').addEventListener('click', () => {
-        if (document.querySelector('#field').value === '') {
-            document.querySelector('#dialog').render('Please enter your name');
-        }
-    });
-</script>
-```
+- [`ok-dialog`](https://github.com/neelkamath/duo-ludio/wiki/OK-Dialog)
 
 # `wave-details`
 
