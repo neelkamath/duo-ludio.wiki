@@ -61,10 +61,10 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 
 |Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|---|
-|`title`|Yes||Title text|`'Delete?'`|
-|`body`|Yes||Body text|`'This will delete the category Meditation.'`|
-|`cancel`|No|`'Cancel'`|Cancel button text|`'Cancel'`|
-|`confirm`|No|`'Confirm'`|Confirm button text|`'Delete'`|
+|`title`|Yes||Title HTML|`'Delete?'`|
+|`body`|Yes||Body HTML|`'This will delete the category Meditation.'`|
+|`cancel`|No|`'Cancel'`|Cancel button HTML|`'Cancel'`|
+|`confirm`|No|`'Confirm'`|Confirm button HTML|`'Delete'`|
 
 ## Members
 
