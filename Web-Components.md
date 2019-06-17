@@ -2,13 +2,7 @@ This project uses the free Material Design version of [Vaadin Components](https:
 
 # `dialog-button`
 
-This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. When placing multiple `dialog-button`s next to each other, list them in reverse order.
-
-## Attributes
-
-|Attribute|Required|Explanation|Example|
-|---|---|---|---|
-|`text`|Yes|Button text|`'OK'`|
+This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. When placing multiple `dialog-button`s next to each other, list them in reverse order. Place the button text between the HTML tags.
 
 ## Members
 
@@ -21,7 +15,7 @@ This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do
 ### HTML
 
 ```html
-<dialog-button text="OK" id="button"></dialog-button>
+<dialog-button id="button">OK</dialog-button>
 ```
 
 ### JavaScript
