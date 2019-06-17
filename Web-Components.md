@@ -121,7 +121,6 @@ This contains the name of an item, and a button to delete it. The dialog is auto
 |Name|Data type|Explanation|
 |---|---|---|
 |`delete`|`vaadin-button`|Delete button; triggers the opening of the dialog containing the cancel and confirm buttons|
-|`cancel`|`vaadin-button`|Cancel button|
 |`confirm`|`vaadin-button`|Confirm button|
 
 ## Example
