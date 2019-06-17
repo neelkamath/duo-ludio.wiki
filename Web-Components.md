@@ -110,11 +110,11 @@ This contains the name of an item, and a button to delete it. The dialog is auto
 
 |Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|---|
-|`item`|Yes||Item text|`'Meditation'`|
-|`dialog-cancel`|No|`'Cancel'`|Dialog's cancel button text|`'No'`|
-|`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button text|`'Delete'`|
-|`dialog-title`|Yes||Dialog's title text|`'Delete?'`|
-|`dialog-body`|Yes||Dialog's body text|`'This will delete the category Meditation.'`|
+|`item`|Yes||Item HTML|`'Meditation'`|
+|`dialog-cancel`|No|`'Cancel'`|Dialog's cancel button HTML|`'No'`|
+|`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button HTML|`'Delete'`|
+|`dialog-title`|Yes||Dialog's title HTML|`'Delete?'`|
+|`dialog-body`|Yes||Dialog's body HTML|`'This will delete the category Meditation.'`|
 
 ## Members
 
