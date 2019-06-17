@@ -193,9 +193,9 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`min-frequency`|Yes|Minimum frequency of wave in Hz|`'8'`|
-|`max-frequency`|Yes|Maximum frequency of wave in Hz|`'12'`|
-|`explanation`|Yes|Text which can contain escaped HTML characters explaining what the wave does|`'This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!'`|
+|`min-frequency`|Yes|Minimum frequency HTML of wave in Hz|`'8'`|
+|`max-frequency`|Yes|Maximum frequency HTML of wave in Hz|`'12'`|
+|`explanation`|Yes|HTML explaining what the wave does|`'This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!'`|
 
 ## Example
 
@@ -224,7 +224,7 @@ This contains strong text as a title, and an HTML body.
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`title`|Yes|Title text|`'Effects'`|
+|`title`|Yes|Title HTML|`'Effects'`|
 |`body`|Yes|Body HTML|`<ul><li>Focusing</li></ul>`|
 
 ## Members
