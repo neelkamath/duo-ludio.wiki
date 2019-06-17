@@ -61,7 +61,7 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 
 |Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|---|
-|`aria-label`|No|`'Confirm dialog'`|ARIA label|`'Confirm deleting category Meditation'`|
+|`aria-label`|No|`'Confirm'`|ARIA label|`'Confirm deleting category Meditation'`|
 |`title`|Yes||Title HTML|`'Delete?'`|
 |`body`|Yes||Body HTML|`'This will delete the category Meditation.'`|
 |`cancel`|No|`'Cancel'`|Cancel button HTML|`'Cancel'`|
