@@ -2,23 +2,6 @@ This project uses the free Material Design version of [Vaadin Components](https:
 
 # `dialog-button`
 
-This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. When placing multiple `dialog-button`s next to each other, list them in reverse order. Place the button text between this element's HTML tags.
-
-## Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`button`|`vaadin-button`|Button|
-
-## Example
-
-```html
-<dialog-button id="button">OK</dialog-button>
-<script>
-    document.querySelector('#button').button.addEventListener('click', () => console.log('Clicked'));
-</script>
-```
-
 # `add-item`
 
 This contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
