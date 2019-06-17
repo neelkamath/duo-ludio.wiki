@@ -55,7 +55,7 @@ adder.button.addEventListener('click', () => {
 
 # `confirm-dialog`
 
-Since Vaadin's confirm dialog component isn't free, a custom web component was created to serve the same purpose.
+Since Vaadin's confirm dialog component isn't free, a custom web component was created to serve the same purpose. Place the dialog body's HTML between this element's HTML tags.
 
 ## Attributes
 
@@ -63,7 +63,6 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 |---|---|---|---|---|
 |`aria-label`|No|`'Confirm'`|ARIA label|`'Confirm deleting category Meditation'`|
 |`title`|Yes||Title HTML|`'Delete?'`|
-|`body`|Yes||Body HTML|`'This will delete the category Meditation.'`|
 |`cancel`|No|`'Cancel'`|Cancel button HTML|`'Cancel'`|
 |`confirm`|No|`'Confirm'`|Confirm button HTML|`'Delete'`|
 
@@ -87,9 +86,10 @@ This renders the dialog.
 <confirm-dialog 
         id="dialog"
         title="Delete?" 
-        body="This will permanently delete the photo."
         confirm="Delete" 
-></confirm-dialog>
+>
+    This will permanently delete the photo.
+</confirm-dialog>
 <vaadin-button id="delete">Delete photo</vaadin-button>
 ```
 
