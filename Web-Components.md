@@ -4,31 +4,7 @@ This project uses the free Material Design version of [Vaadin Components](https:
 - [`confirm-dialog`](https://github.com/neelkamath/duo-ludio/wiki/Confirm-Dialog)
 - [`item-editor`](https://github.com/neelkamath/duo-ludio/wiki/Item-Editor)
 - [`ok-dialog`](https://github.com/neelkamath/duo-ludio/wiki/OK-Dialog)
-
-# `wave-details`
-
-This contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's range, explanation, and benefits. Place the benefits HTML between this element's HTML tags.
-
-## Attributes
-
-|Attribute|Required|Explanation|Example|
-|---|---|---|---|
-|`min`|Yes|Minimum frequency HTML of wave in Hz|`'8'`|
-|`max`|Yes|Maximum frequency HTML of wave in Hz|`'12'`|
-|`explanation`|Yes|HTML explaining what the wave does|`'This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!'`|
-
-## Example
-
-```html
-<wave-details
-        explanation="This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!"
-        id="alpha"
-        max="12"
-        min="8"
->
-    <ul><li>Peak performance</li></ul>
-</wave-details>
-```
+- [`wave-details`](https://github.com/neelkamath/duo-ludio/wiki/Wave-Details)
 
 # `titled-item`
 
