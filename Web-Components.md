@@ -217,14 +217,13 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 
 # `titled-item`
 
-This contains strong text as a title, and an HTML body.
+This contains strong text as a title, and an HTML body. The body's HTML should be placed in between this HTML element's tags.
 
 ## Attributes
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
 |`title`|Yes|Title HTML|`'Effects'`|
-|`body`|Yes|Body HTML|`<ul><li>Focusing</li></ul>`|
 
 ## Member Variables
 
@@ -237,10 +236,9 @@ This contains strong text as a title, and an HTML body.
 ### HTML
 
 ```html
-<titled-item
-        title="Effects"
-        body="<ul><li>Focusing</li><li>Vitality</li></ul>"
-></titled-item>
+<titled-item title="Effects">
+    <ul><li>Focusing</li></ul>
+</titled-item>
 ```
 
 # `tab-icon`
