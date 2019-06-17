@@ -12,16 +12,11 @@ This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do
 
 ## Example
 
-### HTML
-
 ```html
 <dialog-button id="button">OK</dialog-button>
-```
-
-### JavaScript
-
-```js
-document.querySelector('#button').button.addEventListener('click', () => console.log('Clicked'));
+<script>
+    document.querySelector('#button').button.addEventListener('click', () => console.log('Clicked'));
+</script>
 ```
 
 # `add-item`
@@ -37,20 +32,15 @@ This contains a text field for the user to enter the name of an item they'd like
 
 ## Example
 
-### HTML
-
 ```html
 <add-item id="new-item"></add-item>
-```
-
-### JavaScript
-
-```js
-let adder = document.querySelector('#new-item');
-adder.button.addEventListener('click', () => {
-    console.log(adder.field.value);
-    adder.field.value = '';
-});
+<script>
+    let adder = document.querySelector('#new-item');
+    adder.button.addEventListener('click', () => {
+        console.log(adder.field.value);
+        adder.field.value = '';
+    });
+</script>
 ```
 
 # `confirm-dialog`
@@ -80,8 +70,6 @@ This renders the dialog.
 
 ## Example
 
-### HTML
-
 ```html
 <confirm-dialog 
         id="dialog"
@@ -91,16 +79,13 @@ This renders the dialog.
     This will permanently delete the photo.
 </confirm-dialog>
 <vaadin-button id="delete">Delete photo</vaadin-button>
-```
-
-### JavaScript
-
-```js
-document.querySelector('#delete').addEventListener('click', () => {
-    let dialog = document.querySelector('#dialog');
-    dialog.render();
-    dialog.confirm.addEventListener('click', () => localStorage.removeItem('photo'));
-});
+<script>
+    document.querySelector('#delete').addEventListener('click', () => {
+        let dialog = document.querySelector('#dialog');
+        dialog.render();
+        dialog.confirm.addEventListener('click', () => localStorage.removeItem('photo'));
+    });
+</script>
 ```
 
 # `item-editor`
@@ -126,8 +111,6 @@ This contains the name of an item, and a button to delete it. The dialog is auto
 
 ## Example
 
-### HTML
-
 ```html
 <item-editor
         id="meditation-item"
@@ -137,15 +120,12 @@ This contains the name of an item, and a button to delete it. The dialog is auto
 >
     Meditation
 </item-editor>
-```
-
-### JavaScript
-
-```js
-let editor = document.querySelector('#meditation-item');
-editor.delete.addEventListener('click', () => {
-    editor.confirm.addEventListener('click', () => localStorage.removeItem('meditation'));
-});
+<script>
+    let editor = document.querySelector('#meditation-item');
+    editor.delete.addEventListener('click', () => {
+        editor.confirm.addEventListener('click', () => localStorage.removeItem('meditation'));
+    });
+</script>
 ```
 
 # `ok-dialog`
@@ -170,22 +150,17 @@ This renders the dialog.
 
 ## Example
 
-### HTML
-
 ```html
 <ok-dialog id="dialog"></ok-dialog>
 <vaadin-text-field id="field"></vaadin-text-field>
 <vaadin-button id="submit">Submit</vaadin-button>
-```
-
-### JavaScript
-
-```js
-document.querySelector('#submit').addEventListener('click', () => {
-    if (document.querySelector('#field').value === '') {
-        document.querySelector('#dialog').render('Please enter your name');
-    }
-});
+<script>
+    document.querySelector('#submit').addEventListener('click', () => {
+        if (document.querySelector('#field').value === '') {
+            document.querySelector('#dialog').render('Please enter your name');
+        }
+    });
+</script>
 ```
 
 # `wave-details`
@@ -201,8 +176,6 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 |`explanation`|Yes|HTML explaining what the wave does|`'This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!'`|
 
 ## Example
-
-### HTML
 
 ```html
 <wave-details
@@ -233,8 +206,6 @@ This contains strong text as a title, and an HTML body. The body's HTML should b
 
 ## Example
 
-### HTML
-
 ```html
 <titled-item title="Effects">
     <ul><li>Focusing</li></ul>
@@ -253,8 +224,6 @@ This is a tab icon.
 |`src`|Yes|Image source|`'https://bit.ly/2wTc8tv'`|
 
 ## Example
-
-### HTML
 
 ```html
 <tab-icon alt="Alpha" src="https://bit.ly/2wTc8tv"></tab-icon>
