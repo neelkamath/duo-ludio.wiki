@@ -196,8 +196,8 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`min-frequency`|Yes|Minimum frequency HTML of wave in Hz|`'8'`|
-|`max-frequency`|Yes|Maximum frequency HTML of wave in Hz|`'12'`|
+|`min`|Yes|Minimum frequency HTML of wave in Hz|`'8'`|
+|`max`|Yes|Maximum frequency HTML of wave in Hz|`'12'`|
 |`explanation`|Yes|HTML explaining what the wave does|`'This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!'`|
 
 ## Example
@@ -208,8 +208,8 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
 <wave-details
         explanation="This is the &quot;safest&quot; brainwave, and it increasing it can feel awesome!"
         id="alpha"
-        max-frequency="12"
-        min-frequency="8"
+        max="12"
+        min="8"
 >
     <ul><li>Peak performance</li></ul>
 </wave-details>
