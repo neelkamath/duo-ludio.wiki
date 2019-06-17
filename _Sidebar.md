@@ -1,1 +1,1 @@
-- [Binaural Beats](https://github.com/neelkamath/duo-ludio/wiki/Binaural-Beats)
+# [Binaural Beats](https://github.com/neelkamath/duo-ludio/wiki/Binaural-Beats)
