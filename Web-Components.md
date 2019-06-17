@@ -4,7 +4,7 @@ This project uses the free Material Design version of [Vaadin Components](https:
 
 This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. When placing multiple `dialog-button`s next to each other, list them in reverse order. Place the button text between the HTML tags.
 
-## Members
+## Member Variables
 
 |Name|Data type|Explanation|
 |---|---|---|
@@ -28,7 +28,7 @@ document.querySelector('#button').button.addEventListener('click', () => console
 
 This contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
 
-## Members
+## Member Variables
 
 |Name|Data type|Explanation|
 |---|---|---|
@@ -66,7 +66,7 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 |`cancel`|No|`'Cancel'`|Cancel button HTML|`'Cancel'`|
 |`confirm`|No|`'Confirm'`|Confirm button HTML|`'Delete'`|
 
-## Members
+## Member Variables
 
 |Name|Data type|Explanation|
 |---|---|---|
@@ -116,7 +116,7 @@ This contains the name of an item, and a button to delete it. The dialog is auto
 |`dialog-title`|Yes||Dialog's title HTML|`'Delete?'`|
 |`dialog-body`|Yes||Dialog's body HTML|`'This will delete the category Meditation.'`|
 
-## Members
+## Member Variables
 
 |Name|Data type|Explanation|
 |---|---|---|
@@ -149,26 +149,29 @@ editor.delete.addEventListener('click', () => {
 
 # `ok-dialog`
 
-This can be used when only a dismiss message button is required for a dialog's body. It is meant to serve as the body of a `vaadin-dialog` when rendered. 
+This is for dialogs requiring only a dismiss button.
 
 ## Attributes
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`message`|Yes|Message HTML|`'Please enter a category name.'`|
+|`aria-label`|Yes|ARIA label|`'Invalid category name'`|
 
-## Members
+## Member Functions
 
-|Name|Data type|Explanation|
-|---|---|---|
-|`button`|`vaadin-button`|OK button|
+### `render()`
+
+|Parameter|Data type|Explanation|Example|
+|---|---|---|---|
+|`message`|`String`|Message HTML|`'Please enter a category name'`|
 
 ## Example
 
 ### HTML
 
 ```html
-<vaadin-dialog id="dialog"></vaadin-dialog>
+<ok-dialog id="dialog"></ok-dialog>
+<vaadin-text-field id="field"></vaadin-text-field>
 <vaadin-button id="submit">Submit</vaadin-button>
 ```
 
@@ -176,12 +179,9 @@ This can be used when only a dismiss message button is required for a dialog's b
 
 ```js
 document.querySelector('#submit').addEventListener('click', () => {
-    let dialog = document.querySelector('#dialog');
-    dialog.renderer = (root) => root.innerHTML = `
-        <ok-dialog id="ok-dialog" message="Please enter your name."></ok-dialog>
-    `;
-    dialog.opened = true;
-    document.querySelector('#ok-dialog').button.addEventListener('click', () => dialog.opened = false);
+    if (document.querySelector('#field').value === '') {
+        document.querySelector('#dialog').render('Please enter your name');
+    }
 });
 ```
 
@@ -227,7 +227,7 @@ This contains strong text as a title, and an HTML body.
 |`title`|Yes|Title HTML|`'Effects'`|
 |`body`|Yes|Body HTML|`<ul><li>Focusing</li></ul>`|
 
-## Members
+## Member Variables
 
 |Name|Data type|Explanation|
 |---|---|---|
