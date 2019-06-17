@@ -2,8 +2,6 @@ This project uses the free Material Design version of [Vaadin Components](https:
 - [`dialog-button`](https://github.com/neelkamath/duo-ludio/wiki/Dialog-Button)
 - [`add-item`](https://github.com/neelkamath/duo-ludio/wiki/Add-Item)
 
-`add-item` contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
-
 # `confirm-dialog`
 
 Since Vaadin's confirm dialog component isn't free, a custom web component was created to serve the same purpose. Place the dialog body's HTML between this element's HTML tags.
