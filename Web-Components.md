@@ -1,30 +1,8 @@
 This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). You can view Vaadin's docs [here](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. 
+- [`dialog-button`](https://github.com/neelkamath/duo-ludio/wiki/Dialog-Button)
+- [`add-item`](https://github.com/neelkamath/duo-ludio/wiki/Add-Item)
 
-# `dialog-button`
-
-# `add-item`
-
-This contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
-
-## Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`field`|`vaadin-text-field`|Text field containing the item's name|
-|`button`|`vaadin-button`|The button, which when clicked, signifies that the item is to be added|
-
-## Example
-
-```html
-<add-item id="new-item"></add-item>
-<script>
-    let adder = document.querySelector('#new-item');
-    adder.button.addEventListener('click', () => {
-        console.log(adder.field.value);
-        adder.field.value = '';
-    });
-</script>
-```
+`add-item` contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
 
 # `confirm-dialog`
 
