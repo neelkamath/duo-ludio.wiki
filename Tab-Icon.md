@@ -1,5 +1,11 @@
 `tab-icon` is a tab icon.
 
+# Metadata
+
+- HTML name: `tab-icon`
+- JavaScript name: `TabIcon`
+- Path: `src/js/web_components/tab_icon.js`
+
 # Attributes
 
 |Attribute|Required|Explanation|Example|
