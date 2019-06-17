@@ -2,7 +2,7 @@ This project uses the free Material Design version of [Vaadin Components](https:
 
 # `dialog-button`
 
-This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. When placing multiple `dialog-button`s next to each other, list them in reverse order. Place the button text between the HTML tags.
+This is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. When placing multiple `dialog-button`s next to each other, list them in reverse order. Place the button text between this element's HTML tags.
 
 ## Member Variables
 
@@ -190,7 +190,7 @@ document.querySelector('#submit').addEventListener('click', () => {
 
 # `wave-details`
 
-This contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's range, explanation, and benefits. The benefits will have to be added via JavaScript using the member `benefits`.
+This contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's range, explanation, and benefits. Place the benefits HTML between this element's HTML tags.
 
 ## Attributes
 
@@ -210,13 +210,9 @@ This contains an expandable item describing a wave (e.g., alpha wave), with the 
         id="alpha"
         max-frequency="12"
         min-frequency="8"
-></wave-details>
-```
-
-### JavaScript
-
-```js
-document.querySelector('#alpha').benefits.innerHTML = `<li>Peak performance</li>`;
+>
+    <ul><li>Peak performance</li></ul>
+</wave-details>
 ```
 
 # `titled-item`
