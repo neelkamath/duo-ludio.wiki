@@ -1,51 +1,7 @@
 This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). You can view Vaadin's docs [here](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. 
 - [`dialog-button`](https://github.com/neelkamath/duo-ludio/wiki/Dialog-Button)
 - [`add-item`](https://github.com/neelkamath/duo-ludio/wiki/Add-Item)
-
-# `confirm-dialog`
-
-Since Vaadin's confirm dialog component isn't free, a custom web component was created to serve the same purpose. Place the dialog body's HTML between this element's HTML tags.
-
-## Attributes
-
-|Attribute|Required|Default|Explanation|Example|
-|---|---|---|---|---|
-|`aria-label`|No|`'Confirm'`|ARIA label|`'Confirm deleting category Meditation'`|
-|`title`|Yes||Title HTML|`'Delete?'`|
-|`cancel`|No|`'Cancel'`|Cancel button HTML|`'Cancel'`|
-|`confirm`|No|`'Confirm'`|Confirm button HTML|`'Delete'`|
-
-## Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`confirm`|`vaadin-button`|Confirm button|
-
-## Member Functions
-
-### `render()`
-
-This renders the dialog.
-
-## Example
-
-```html
-<confirm-dialog 
-        id="dialog"
-        title="Delete?" 
-        confirm="Delete" 
->
-    This will permanently delete the photo.
-</confirm-dialog>
-<vaadin-button id="delete">Delete photo</vaadin-button>
-<script>
-    document.querySelector('#delete').addEventListener('click', () => {
-        let dialog = document.querySelector('#dialog');
-        dialog.render();
-        dialog.confirm.addEventListener('click', () => localStorage.removeItem('photo'));
-    });
-</script>
-```
+- [`confirm-dialog`](https://github.com/neelkamath/duo-ludio/wiki/Confirm-Dialog)
 
 # `item-editor`
 
