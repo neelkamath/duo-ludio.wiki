@@ -105,14 +105,13 @@ document.querySelector('#delete').addEventListener('click', () => {
 
 # `item-editor`
 
-This contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked.
+This contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked. The item's HTML is to be placed between this element's HTML tags.
 
 ## Attributes
 
 |Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|---|
 |`aria-label`|No|`'Edit item'`|ARIA label|`'Edit category Meditation'`|
-|`item`|Yes||Item HTML|`'Meditation'`|
 |`dialog-cancel`|No|`'Cancel'`|Dialog's cancel button HTML|`'No'`|
 |`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button HTML|`'Delete'`|
 |`dialog-title`|Yes||Dialog's title HTML|`'Delete?'`|
@@ -132,11 +131,12 @@ This contains the name of an item, and a button to delete it. The dialog is auto
 ```html
 <item-editor
         id="meditation-item"
-        item="Meditation"
         dialog-title="Delete?"
         dialog-body="This will delete the category Meditation."
         dialog-confirm="Delete"
-></item-editor>
+>
+    Meditation
+</item-editor>
 ```
 
 ### JavaScript
