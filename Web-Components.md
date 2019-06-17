@@ -5,30 +5,7 @@ This project uses the free Material Design version of [Vaadin Components](https:
 - [`item-editor`](https://github.com/neelkamath/duo-ludio/wiki/Item-Editor)
 - [`ok-dialog`](https://github.com/neelkamath/duo-ludio/wiki/OK-Dialog)
 - [`wave-details`](https://github.com/neelkamath/duo-ludio/wiki/Wave-Details)
-
-# `titled-item`
-
-This contains strong text as a title, and an HTML body. The body's HTML should be placed in between this HTML element's tags.
-
-## Attributes
-
-|Attribute|Required|Explanation|Example|
-|---|---|---|---|
-|`title`|Yes|Title HTML|`'Effects'`|
-
-## Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`body`|`div`|Body|
-
-## Example
-
-```html
-<titled-item title="Effects">
-    <ul><li>Focusing</li></ul>
-</titled-item>
-```
+- [`titled-item`](https://github.com/neelkamath/duo-ludio/wiki/Titled-Item)
 
 # `tab-icon`
 
