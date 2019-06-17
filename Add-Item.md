@@ -1,3 +1,5 @@
+`add-item` contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
+
 # Member Variables
 
 |Name|Data type|Explanation|
