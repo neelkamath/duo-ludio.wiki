@@ -1,5 +1,11 @@
 `item-editor` contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked. The item's HTML is to be placed between this element's HTML tags.
 
+# Metadata
+
+- HTML name: `item-editor`
+- JavaScript name: `ItemEditor`
+- Path: `src/js/web_components/item_editor.js`
+
 # Attributes
 
 |Attribute|Required|Default|Explanation|Example|
