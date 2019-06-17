@@ -55,12 +55,13 @@ adder.button.addEventListener('click', () => {
 
 # `confirm-dialog`
 
-Since Vaadin's confirm dialog component isn't free, a custom web component was created to serve the same purpose. This component is meant to be used as the root HTML of a `vaadin-dialog` when rendered.
+Since Vaadin's confirm dialog component isn't free, a custom web component was created to serve the same purpose.
 
 ## Attributes
 
 |Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|---|
+|`aria-label`|No|`'Confirm dialog'`|ARIA label|`'Confirm deleting category Meditation'`|
 |`title`|Yes||Title HTML|`'Delete?'`|
 |`body`|Yes||Body HTML|`'This will delete the category Meditation.'`|
 |`cancel`|No|`'Cancel'`|Cancel button HTML|`'Cancel'`|
@@ -70,35 +71,35 @@ Since Vaadin's confirm dialog component isn't free, a custom web component was c
 
 |Name|Data type|Explanation|
 |---|---|---|
-|`cancel`|`vaadin-button`|Cancel button|
 |`confirm`|`vaadin-button`|Confirm button|
+
+## Member Functions
+
+### `render()`
+
+This renders the dialog.
 
 ## Example
 
 ### HTML
 
 ```html
-<vaadin-dialog id="delete-photo-dialog" no-close-on-esc no-close-on-outside-click></vaadin-dialog>
-<vaadin-button id="delete-photo">Delete photo</vaadin-button>
+<confirm-dialog 
+        id="dialog"
+        title="Delete?" 
+        body="This will permanently delete the photo."
+        confirm="Delete" 
+></confirm-dialog>
+<vaadin-button id="delete">Delete photo</vaadin-button>
 ```
 
 ### JavaScript
 
 ```js
-document.querySelector('#delete-photo').addEventListener('click', () => {
-    let dialog = document.querySelector('#delete-photo-dialog');
-    dialog.renderer = (root) => root.innerHTML = `
-        <confirm-dialog 
-            id="photo-confirm-dialog"
-            title="Delete?" 
-            body="This will permanently delete the photo."
-            confirm="Delete" 
-        ></confirm-dialog>
-    `;
-    dialog.opened = true;
-    let confirmDialog = document.querySelector('#photo-confirm-dialog');
-    confirmDialog.cancel.addEventListener('click', () => dialog.opened = false);
-    confirmDialog.confirm.addEventListener('click', () => dialog.opened = false);
+document.querySelector('#delete').addEventListener('click', () => {
+    let dialog = document.querySelector('#dialog');
+    dialog.render();
+    dialog.confirm.addEventListener('click', () => localStorage.removeItem('photo'));
 });
 ```
 
@@ -110,6 +111,7 @@ This contains the name of an item, and a button to delete it. The dialog is auto
 
 |Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|---|
+|`aria-label`|No|`'Edit item'`|ARIA label|`'Edit category Meditation'`|
 |`item`|Yes||Item HTML|`'Meditation'`|
 |`dialog-cancel`|No|`'Cancel'`|Dialog's cancel button HTML|`'No'`|
 |`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button HTML|`'Delete'`|
@@ -159,6 +161,8 @@ This is for dialogs requiring only a dismiss button.
 ## Member Functions
 
 ### `render()`
+
+This renders the dialog.
 
 |Parameter|Data type|Explanation|Example|
 |---|---|---|---|
