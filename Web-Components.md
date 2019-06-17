@@ -1,4 +1,6 @@
-This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). You can view Vaadin's docs [here](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. Every single custom web component has been imported in the JavaScript entry point, `src/js/index.js`, as well. 
+This project uses the free Material Design version of [Vaadin Components](https://vaadin.com/components). You can view Vaadin's docs [here](https://vaadin.com/components). For ease of usage, every single component has been installed and imported, regardless of whether it is used or not. 
+
+Every single custom web component has been imported in the JavaScript entry point `src/js/index.js`, and are documented below.
 - [`dialog-button`](https://github.com/neelkamath/duo-ludio/wiki/Dialog-Button)
 - [`add-item`](https://github.com/neelkamath/duo-ludio/wiki/Add-Item)
 - [`confirm-dialog`](https://github.com/neelkamath/duo-ludio/wiki/Confirm-Dialog)
