@@ -1,5 +1,11 @@
 `wave-details` contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's range, explanation, and benefits. Place the benefits HTML between this element's HTML tags.
 
+# Metadata
+
+- HTML name: `wave-details`
+- JavaScript name: `WaveDetails`
+- Path: `src/js/web_components/wave_details.js`
+
 # Attributes
 
 |Attribute|Required|Explanation|Example|
