@@ -1,0 +1,19 @@
+# Member Variables
+
+|Name|Data type|Explanation|
+|---|---|---|
+|`field`|`vaadin-text-field`|Text field containing the item's name|
+|`button`|`vaadin-button`|The button, which when clicked, signifies that the item is to be added|
+
+# Example
+
+```html
+<add-item id="new-item"></add-item>
+<script>
+    let adder = document.querySelector('#new-item');
+    adder.button.addEventListener('click', () => {
+        console.log(adder.field.value);
+        adder.field.value = '';
+    });
+</script>
+```
