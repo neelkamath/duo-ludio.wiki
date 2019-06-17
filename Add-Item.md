@@ -1,5 +1,11 @@
 `add-item` contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
 
+# Metadata
+
+- HTML name: `add-item`
+- JavaScript name: `ItemAdder`
+- Path: `src/js/web_components/add_item.js`
+
 # Member Variables
 
 |Name|Data type|Explanation|
