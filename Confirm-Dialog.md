@@ -1,5 +1,11 @@
 Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created to serve the same purpose. Place the dialog body's HTML between this element's HTML tags.
 
+# Metadata
+
+- HTML name: `confirm-dialog`
+- JavaScript name: `ConfirmDialog`
+- Path: `src/js/web_components/confirm_dialog.js`
+
 # Attributes
 
 |Attribute|Required|Default|Explanation|Example|
