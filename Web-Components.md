@@ -155,7 +155,7 @@ This can be used when only a dismiss message button is required for a dialog's b
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`message`|Yes|Message text|`'Please enter a category name.'`|
+|`message`|Yes|Message HTML|`'Please enter a category name.'`|
 
 ## Members
 
