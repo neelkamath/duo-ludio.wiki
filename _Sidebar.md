@@ -1,2 +1,0 @@
-<strong>[Binaural Beats](https://github.com/neelkamath/duo-ludio/wiki/Binaural-Beats)</strong>
-<strong>[Continuous Delivery](https://github.com/neelkamath/duo-ludio/wiki/Continuous-Deployment)</strong>
