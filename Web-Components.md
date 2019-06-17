@@ -155,7 +155,7 @@ This is for dialogs requiring only a dismiss button.
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`aria-label`|Yes|ARIA label|`'Invalid category name'`|
+|`aria-label`|No|ARIA label|`'Invalid category name'`|
 
 ## Member Functions
 
