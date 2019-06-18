@@ -12,12 +12,6 @@
 |---|---|---|---|
 |`title`|Yes|Title HTML|`'Effects'`|
 
-# Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`body`|`div`|Body|
-
 # Example
 
 ```html
