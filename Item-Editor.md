@@ -1,4 +1,4 @@
-`item-editor` contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked.
+`item-editor` contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked. Place the item's HTML in between this element's HTML tags.
 
 # Metadata
 
@@ -11,7 +11,6 @@
 |Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|---|
 |`aria-label`|No|`'Edit item'`|ARIA label|`'Edit category Meditation'`|
-|`item`|Yes||Item HTML|`'Meditation'`|
 |`dialog-cancel`|No|`'Cancel'`|Dialog's cancel button HTML|`'No'`|
 |`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button HTML|`'Delete'`|
 |`dialog-title`|Yes||Dialog's title HTML|`'Delete?'`|
@@ -32,8 +31,9 @@
         dialog-confirm="Delete"
         dialog-title="Delete?"
         id="editor"
-        item="Meditation"
-></item-editor>
+>
+    Meditation
+</item-editor>
 <script>
     let editor = document.querySelector('#editor');
     editor.delete.addEventListener('click', () => {
