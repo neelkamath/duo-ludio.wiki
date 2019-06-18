@@ -1,3 +1,5 @@
+![Demo](https://imgur.com/0WRTVVP)
+
 `titled-item` contains a title and a body.
 
 # Metadata
