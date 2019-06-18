@@ -6,17 +6,11 @@
 - JavaScript name: `DialogButton`
 - Path: `src/js/web_components/dialog_button.js`
 
-# Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`button`|`vaadin-button`|Button|
-
 # Example
 
 ```html
 <dialog-button id="button">OK</dialog-button>
 <script>
-    document.querySelector('#button').button.addEventListener('click', () => console.log('Clicked'));
+    document.querySelector('#button').addEventListener('click', () => console.log('Clicked'));
 </script>
 ```
