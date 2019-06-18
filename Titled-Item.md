@@ -1,4 +1,4 @@
-![Demo](https://imgur.com/a/QmXPW6p)
+![Demo](https://i.imgur.com/0WRTVVP.png)
 
 `titled-item` contains a title and a body.
 
