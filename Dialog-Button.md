@@ -12,7 +12,5 @@
 
 ```html
 <dialog-button id="button">OK</dialog-button>
-<script>
-    document.querySelector('#button').addEventListener('click', () => console.log('Clicked'));
-</script>
+<script>document.querySelector('#button').addEventListener('click', () => console.log('Clicked'));</script>
 ```
