@@ -1,3 +1,5 @@
+![Demo](https://im2.ezgif.com/tmp/ezgif-2-6c99fa37d48d.gif)
+
 `wave-details` contains an expandable item describing a wave (e.g., alpha wave). When expanded, it shows the wave's range, explanation, and benefits.
 
 # Metadata
