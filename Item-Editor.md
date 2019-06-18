@@ -1,3 +1,5 @@
+![Demo](https://im2.ezgif.com/tmp/ezgif-2-30837c5b4d59.gif)
+
 `item-editor` contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked.
 
 # Metadata
@@ -28,16 +30,16 @@
 
 ```html
 <item-editor
-        id="meditation-item"
-        dialog-title="Delete?"
         dialog-body="This will delete the category Meditation."
         dialog-confirm="Delete"
+        dialog-title="Delete?"
+        id="editor"
         item="Meditation"
 ></item-editor>
 <script>
-    let editor = document.querySelector('#meditation-item');
+    let editor = document.querySelector('#editor');
     editor.delete.addEventListener('click', () => {
-        editor.confirm.addEventListener('click', () => localStorage.removeItem('meditation'));
+        editor.confirm.addEventListener('click', () => console.log('Confirmed'));
     });
 </script>
 ```
