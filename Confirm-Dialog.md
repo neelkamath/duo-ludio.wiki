@@ -1,4 +1,4 @@
-Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created to serve the same purpose. Place the dialog body's HTML between this element's HTML tags.
+Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created to serve the same purpose. Place the body HTML between this element's HTML tags.
 
 # Metadata
 
