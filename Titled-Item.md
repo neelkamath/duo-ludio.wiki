@@ -1,4 +1,4 @@
-`titled-item` contains strong text as a title, and an HTML body. The body's HTML should be placed in between this HTML element's tags.
+`titled-item` contains a title and a body. The body's HTML should be placed in between this HTML element's tags.
 
 # Metadata
 
