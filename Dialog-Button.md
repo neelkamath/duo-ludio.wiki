@@ -1,6 +1,4 @@
-![Demo](https://im2.ezgif.com/tmp/ezgif-2-00bbe0695c63.gif)
-
-`dialog-button` is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. When placing multiple `dialog-button`s next to each other, list them in reverse order. Place the button text between this element's HTML tags.
+`dialog-button` is an alternative to `vaadin-button` for dialogs, since `vaadin-button`s do not follow Material Design's spec very well. When placing multiple `dialog-button`s next to each other, list them in reverse order. Place the button HTML between this element's HTML tags.
 
 # Metadata
 
