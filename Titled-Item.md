@@ -18,5 +18,5 @@
 # Example
 
 ```html
-<titled-item title="Effects" item="<ul><li>Focusing</li></ul>"></titled-item>
+<titled-item item="<ul><li>Focusing</li></ul>" title="Effects"></titled-item>
 ```
