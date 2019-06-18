@@ -1,5 +1,3 @@
-![Demo](https://im2.ezgif.com/tmp/ezgif-2-fa912916b86d.gif)
-
 `ok-dialog` is for dialogs requiring only a dismiss button.
 
 # Metadata
