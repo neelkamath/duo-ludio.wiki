@@ -1,3 +1,5 @@
+![Demo](https://i.imgur.com/aZAQ0wX.png)
+
 `tab-icon` is a tab icon.
 
 # Metadata
