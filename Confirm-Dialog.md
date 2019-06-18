@@ -1,3 +1,5 @@
+![Demo](https://im2.ezgif.com/tmp/ezgif-2-81e8b0a66046.gif)
+
 Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created to serve the same purpose. Place the body HTML between this element's HTML tags.
 
 # Metadata
@@ -30,10 +32,10 @@ This renders the dialog.
 # Example
 
 ```html
-<confirm-dialog 
+<confirm-dialog
+        confirm="Delete"
         id="dialog"
-        title="Delete?" 
-        confirm="Delete" 
+        title="Delete?"
 >
     This will permanently delete the photo.
 </confirm-dialog>
@@ -42,7 +44,7 @@ This renders the dialog.
     document.querySelector('#delete').addEventListener('click', () => {
         let dialog = document.querySelector('#dialog');
         dialog.render();
-        dialog.confirm.addEventListener('click', () => localStorage.removeItem('photo'));
+        dialog.confirm.addEventListener('click', () => console.log('Confirmed'));
     });
 </script>
 ```
