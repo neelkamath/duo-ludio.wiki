@@ -1,3 +1,5 @@
+![Demo](https://im2.ezgif.com/tmp/ezgif-2-a04aaa8ecf41.gif)
+
 `add-item` contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
 
 # Metadata
