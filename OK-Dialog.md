@@ -1,3 +1,5 @@
+![Demo](https://im2.ezgif.com/tmp/ezgif-2-fa912916b86d.gif)
+
 `ok-dialog` is for dialogs requiring only a dismiss button.
 
 # Metadata
@@ -26,13 +28,10 @@ This renders the dialog.
 
 ```html
 <ok-dialog id="dialog"></ok-dialog>
-<vaadin-text-field id="field"></vaadin-text-field>
 <vaadin-button id="submit">Submit</vaadin-button>
 <script>
     document.querySelector('#submit').addEventListener('click', () => {
-        if (document.querySelector('#field').value === '') {
-            document.querySelector('#dialog').render('Please enter your name');
-        }
+        document.querySelector('#dialog').render('Please enter your name.');
     });
 </script>
 ```
