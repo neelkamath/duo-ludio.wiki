@@ -1,4 +1,4 @@
-`wave-details` contains an expandable item describing a wave (e.g., alpha wave), with the summary as `Details`. When expanded, it shows the wave's range, explanation, and benefits. Place the benefits HTML between this element's HTML tags.
+`wave-details` contains an expandable item describing a wave (e.g., alpha wave). When expanded, it shows the wave's range, explanation, and benefits. Place the benefits HTML between this element's HTML tags.
 
 # Metadata
 
