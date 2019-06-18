@@ -1,4 +1,4 @@
-`titled-item` contains a title and a body. The body's HTML should be placed in between this HTML element's tags.
+`titled-item` contains a title and a body.
 
 # Metadata
 
@@ -11,11 +11,10 @@
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
 |`title`|Yes|Title HTML|`'Effects'`|
+|`item`|Yes|Body HTML|`'<ul><li>Focusing</li></ul>'`|
 
 # Example
 
 ```html
-<titled-item title="Effects">
-    <ul><li>Focusing</li></ul>
-</titled-item>
+<titled-item title="Effects" item="<ul><li>Focusing</li></ul>"></titled-item>
 ```
