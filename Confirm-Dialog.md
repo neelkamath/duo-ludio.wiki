@@ -1,5 +1,3 @@
-![Demo](https://im2.ezgif.com/tmp/ezgif-2-81e8b0a66046.gif)
-
 Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created to serve the same purpose. Place the body HTML between this element's HTML tags.
 
 # Metadata
