@@ -1,5 +1,3 @@
-![Demo](https://im2.ezgif.com/tmp/ezgif-2-30837c5b4d59.gif)
-
 `item-editor` contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked.
 
 # Metadata
