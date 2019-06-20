@@ -10,9 +10,9 @@
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`min`|Yes|Minimum frequency HTML of wave in Hz|`'8'`|
-|`max`|Yes|Maximum frequency HTML of wave in Hz|`'12'`|
-|`explanation`|Yes|HTML explaining what the wave does|`'This is the &quot;safest&quot; brainwave, and increasing it can feel awesome!'`|
+|`min`|Yes|Minimum frequency HTML of wave in Hz|`8`|
+|`max`|Yes|Maximum frequency HTML of wave in Hz|`12`|
+|`explanation`|Yes|HTML explaining what the wave does|`This is the &quot;safest&quot; brainwave, and increasing it can feel awesome!`|
 
 # Example
 
