@@ -24,7 +24,5 @@
 # Example
 
 ```html
-<track-data track-type="pure" hz="8">
-    <ul><li>Super-learning new information; memorisation, not comprehension</li></ul>
-</track-data>
+<track-data track-type="pure" hz="8"></track-data>
 ```
