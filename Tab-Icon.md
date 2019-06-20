@@ -10,8 +10,8 @@
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`alt`|Yes|Alternative text to display if the image can't be seen|`'Alpha'`|
-|`src`|Yes|Image source|`'https://bit.ly/2wTc8tv'`|
+|`alt`|Yes|Alternative text to display if the image can't be seen|`Alpha`|
+|`src`|Yes|Image source|`https://bit.ly/2wTc8tv`|
 
 # Example
 
