@@ -9,3 +9,4 @@ Every single custom web component has been imported in the JavaScript entry poin
 - [`wave-details`](https://github.com/neelkamath/duo-ludio/wiki/Wave-Details)
 - [`titled-item`](https://github.com/neelkamath/duo-ludio/wiki/Titled-Item)
 - [`tab-icon`](https://github.com/neelkamath/duo-ludio/wiki/Tab-Icon)
+- [`track-data`](https://github.com/neelkamath/duo-ludio/wiki/Track-Data)
