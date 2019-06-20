@@ -10,7 +10,7 @@
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`aria-label`|No|ARIA label|`'Invalid category name'`|
+|`aria-label`|No|ARIA label|`Invalid category name`|
 
 # Member Functions
 
