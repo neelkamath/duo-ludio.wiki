@@ -10,7 +10,7 @@
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`title`|Yes|Title HTML|`'Effects'`|
+|`title`|Yes|Title HTML|`Effects`|
 
 # Example
 
