@@ -10,10 +10,10 @@
 
 |Attribute|Required|Explanation|Example|
 |---|---|---|---|
-|`track-type`|Yes|Either `'pure'`, `'isochronic'`, or `'solfeggio'`|`'solfeggio'`|
-|`hz`|If the attribute `track-type` has the value `'pure'`|Track's frequency in Hz|`'8'`|
-|`binaural-hz`|If the attribute `track-type` has the value `'solfeggio'`|Frequency in Hz of the binaural beats|`'12'`|
-|`solfeggio-hz`|If the attribute `track-type` has the value `'solfeggio'`|Frequency in Hz of the solfeggio|`'396'`|
+|`track-type`|Yes|Either `'pure'`, `'isochronic'`, or `'solfeggio'`|`solfeggio`|
+|`hz`|If the attribute `track-type` has the value `'pure'`|Track's frequency in Hz|`8`|
+|`binaural-hz`|If the attribute `track-type` has the value `'solfeggio'`|Frequency in Hz of the binaural beats|`12`|
+|`solfeggio-hz`|If the attribute `track-type` has the value `'solfeggio'`|Frequency in Hz of the solfeggio|`396`|
 
 # Member Variables
 
