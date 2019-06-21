@@ -32,9 +32,8 @@
         dialog-confirm="Delete"
         dialog-title="Delete?"
         id="editor"
->
-    Meditation
-</item-editor>
+        item="Meditation"
+></item-editor>
 <script>
     let editor = document.querySelector('#editor');
     editor.delete.addEventListener('click', () => {
