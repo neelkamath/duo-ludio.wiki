@@ -28,7 +28,7 @@
 
 ## `isInvalid()`
 
-This user-supplied function will decide whether the new item's name is valid.
+This user-supplied function will decide whether the item's name is valid. If the item
 
 |Parameter|Data type|Explanation|Example|
 |---|---|---|---|
