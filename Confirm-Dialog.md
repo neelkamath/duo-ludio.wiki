@@ -11,9 +11,9 @@ Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created
 |Attribute|Required|Default|Explanation|Example|
 |---|---|---|---|---|
 |`aria-label`|No|`'Confirm'`|ARIA label|`Confirm deleting category Meditation`|
-|`title`|Yes||Title HTML|`Delete?`|
-|`cancel`|No|`'Cancel'`|Cancel button HTML|`Cancel`|
-|`confirm`|No|`'Confirm'`|Confirm button HTML|`Delete`|
+|`title`|Yes||Title|`Delete?`|
+|`cancel`|No|`'Cancel'`|Cancel button|`Cancel`|
+|`confirm`|No|`'Confirm'`|Confirm button|`Delete`|
 
 # Member Variables
 
