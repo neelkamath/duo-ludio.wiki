@@ -20,7 +20,7 @@ This renders the dialog.
 
 |Parameter|Data type|Explanation|Example|
 |---|---|---|---|
-|`message`|`String`|Message HTML|`'Please enter a category name'`|
+|`message`|`String`|Message|`'Please enter a category name'`|
 
 # Example
 
