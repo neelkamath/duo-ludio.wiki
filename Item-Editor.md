@@ -24,6 +24,16 @@
 |`delete`|`vaadin-button`|Delete button; triggers the opening of the dialog containing the cancel and confirm buttons|
 |`confirm`|`vaadin-button`|Confirm button|
 
+# Member Functions
+
+## `isInvalid()`
+
+This user-supplied function will decide whether the new item's name is valid.
+
+|Parameter|Data type|Explanation|Example|
+|---|---|---|---|
+|`name`|`String`|
+
 # Example
 
 ```html
