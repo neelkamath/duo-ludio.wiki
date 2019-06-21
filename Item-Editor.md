@@ -1,4 +1,4 @@
-`item-editor` contains the name of an item, and a button to delete it. The dialog is automatically closed when the cancel or confirm buttons are clicked. Place the item's HTML in between this element's HTML tags.
+`item-editor` contains an item's name which can be edited or deleted.
 
 # Metadata
 
@@ -15,6 +15,7 @@
 |`dialog-confirm`|No|`'Confirm'`|Dialog's confirm button HTML|`Delete`|
 |`dialog-title`|Yes||Dialog's title HTML|`Delete?`|
 |`dialog-body`|Yes||Dialog's body HTML|`This will delete the category Meditation.`|
+|`item`|Yes|Item's HTML|`Meditation`|
 
 # Member Variables
 
