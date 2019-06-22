@@ -11,7 +11,12 @@
 |Name|Data type|Explanation|
 |---|---|---|
 |`field`|`vaadin-text-field`|Text field containing the item's name|
-|`button`|`vaadin-button`|The button, which when clicked, signifies that the item is to be added|
+
+# Events
+
+## `add`
+
+This is fired when an item is to be added.
 
 # Example
 
@@ -19,7 +24,7 @@
 <add-item id="new-item"></add-item>
 <script>
     let adder = document.querySelector('#new-item');
-    adder.button.addEventListener('click', () => {
+    adder.addEventListener('add', () => {
         console.log(adder.field.value);
         adder.field.value = '';
     });
