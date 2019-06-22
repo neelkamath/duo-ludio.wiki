@@ -17,13 +17,6 @@
 |`dialog-body`|Yes||Dialog's body HTML|`This will delete the category Meditation.`|
 |`item`|Yes|Item's|`Meditation`|
 
-# Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`delete`|`vaadin-button`|Delete button; triggers the opening of the dialog containing the cancel and confirm buttons|
-|`confirm`|`vaadin-button`|Confirm button|
-
 # Member Functions
 
 ## `isInvalid()`
@@ -42,6 +35,12 @@ This user-supplied function will be called whenever the item's name has been suc
 |---|---|---|---|
 |`oldName`|`String`|Item's original name|`'Meditation'`|
 |`newName`|`String`|Item's new name|`'HW'`|
+
+# Events
+
+## `delete`
+
+This is sent when the item's new name was successfully edited.
 
 # Example
 
