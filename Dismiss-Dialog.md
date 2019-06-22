@@ -1,10 +1,10 @@
-`ok-dialog` is for dialogs requiring only a dismiss button.
+`ok-dialog` is for dialogs requiring no buttons.
 
 # Metadata
 
-- HTML name: `ok-dialog`
-- JavaScript name: `OKDialog`
-- Path: `src/js/web_components/ok_dialog.js`
+- HTML name: `dismiss-dialog`
+- JavaScript name: `DismissDialog`
+- Path: `src/js/web_components/dismiss_dialog.js`
 
 # Attributes
 
