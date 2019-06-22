@@ -40,7 +40,7 @@ This user-supplied function will be called whenever the item's name has been suc
 
 ## `delete`
 
-This is sent when the item's new name was successfully edited.
+This is sent when the item is deleted.
 
 # Example
 
@@ -54,9 +54,7 @@ This is sent when the item's new name was successfully edited.
 ></item-editor>
 <script>
     let editor = document.querySelector('#editor');
-    editor.delete.addEventListener('click', () => {
-        editor.confirm.addEventListener('click', () => console.log('Item should be deleted'));
-    });
+    editor.addEventListener('delete', () => console.log('Item should be deleted'));
     editor.isInvalid = (name) => name === '' ? 'The name cannot be empty' : null;
     editor.setItem = (oldName, newName) => console.log(`${oldName} should be changed to ${newName}`);
 </script>
