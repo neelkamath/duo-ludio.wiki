@@ -35,7 +35,14 @@ This is sent after this element is removed from the DOM (i.e., the item was dele
 
 ## `set`
 
-This is fired whenever the item's name has been successfully changed (i.e., the user edited the item's name, and `isInvalid()` returned `null`). The event's `detail`
+This is fired whenever the item's name has been successfully changed (i.e., the user edited the item's name, and `isInvalid()` returned `null`).
+
+### `detail`
+
+|Key|Data type|Explanation|Example|
+|---|---|---|---|
+|`oldName`|`String`|Item's original name|`'Meditation'`|
+|`newName`|`String`|Item's new name|`'HW'`|
 
 # Example
 
@@ -51,6 +58,9 @@ This is fired whenever the item's name has been successfully changed (i.e., the 
     let editor = document.querySelector('#editor');
     editor.addEventListener('delete', () => console.log('Item should be deleted'));
     editor.isInvalid = (name) => name === '' ? 'The name cannot be empty' : null;
-    editor.setItem = (oldName, newName) => console.log(`${oldName} should be changed to ${newName}`);
+    editor.addEventListener('set', (event) => {
+        let {oldName, newName} = event.detail;
+        console.log(`${oldName} updated to ${newName}`);
+    });
 </script>
 ```
