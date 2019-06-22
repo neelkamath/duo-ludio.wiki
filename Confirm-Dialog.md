@@ -15,17 +15,17 @@ Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created
 |`cancel`|No|`'Cancel'`|Cancel button|`Cancel`|
 |`confirm`|No|`'Confirm'`|Confirm button|`Delete`|
 
-# Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`confirm`|`vaadin-button`|Confirm button|
-
 # Member Functions
 
 ## `render()`
 
 This renders the dialog.
+
+# Events
+
+## `confirm`
+
+This is fired when the confirm button is clicked.
 
 # Example
 
@@ -42,7 +42,7 @@ This renders the dialog.
     document.querySelector('#delete').addEventListener('click', () => {
         let dialog = document.querySelector('#dialog');
         dialog.render();
-        dialog.confirm.addEventListener('click', () => console.log('Confirmed'));
+        dialog.addEventListener('confirm', () => console.log('Confirmed'));
     });
 </script>
 ```
