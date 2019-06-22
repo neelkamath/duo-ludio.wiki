@@ -40,7 +40,7 @@ This user-supplied function will be called whenever the item's name has been suc
 
 ## `delete`
 
-This is sent when the item is deleted.
+This is sent after this element is removed from the DOM (i.e., the item was deleted).
 
 # Example
 
