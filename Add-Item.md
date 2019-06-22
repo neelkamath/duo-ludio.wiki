@@ -1,4 +1,4 @@
-`add-item` contains a text field for the user to enter the name of an item they'd like to add, and a button to add it.
+`add-item` contains a text field for the user to enter the name of an item they'd like to add, and a button to add it. When the button is clicked, the text field is cleared.
 
 # Metadata
 
@@ -6,17 +6,11 @@
 - JavaScript name: `ItemAdder`
 - Path: `src/js/web_components/add_item.js`
 
-# Member Variables
-
-|Name|Data type|Explanation|
-|---|---|---|
-|`field`|`vaadin-text-field`|Text field containing the item's name|
-
 # Events
 
 ## `add`
 
-This is fired when an item is to be added.
+This is fired when an item is to be added. `detail` contains the field's value.
 
 # Example
 
@@ -24,9 +18,6 @@ This is fired when an item is to be added.
 <add-item id="new-item"></add-item>
 <script>
     let adder = document.querySelector('#new-item');
-    adder.addEventListener('add', () => {
-        console.log(adder.field.value);
-        adder.field.value = '';
-    });
+    adder.addEventListener('add', (event) => console.log(event.detail.trim()));
 </script>
 ```
