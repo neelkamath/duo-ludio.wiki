@@ -27,20 +27,15 @@ This user-supplied function will decide whether the item's new name is valid. If
 |---|---|---|---|
 |`name`|`String`|The item's new name|`'HW'`|
 
-## `setItem()`
-
-This user-supplied function will be called whenever the item's name has been successfully changed (i.e., the user edited the item's name, and `isInvalid()` returned `null`).
-
-|Parameter|Data type|Explanation|Example|
-|---|---|---|---|
-|`oldName`|`String`|Item's original name|`'Meditation'`|
-|`newName`|`String`|Item's new name|`'HW'`|
-
 # Events
 
 ## `delete`
 
 This is sent after this element is removed from the DOM (i.e., the item was deleted).
+
+## `set`
+
+This is fired whenever the item's name has been successfully changed (i.e., the user edited the item's name, and `isInvalid()` returned `null`). The event's `detail`
 
 # Example
 
