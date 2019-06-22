@@ -15,11 +15,11 @@
 |`binaural-hz`|If the attribute `track-type` has the value `'solfeggio'`|Frequency in Hz of the binaural beats|`12`|
 |`solfeggio-hz`|If the attribute `track-type` has the value `'solfeggio'`|Frequency in Hz of the solfeggio|`396`|
 
-# Member Variables
+# Events
 
-|Name|Data type|Explanation|
-|---|---|---|
-|`button`|`vaadin-button`|The button meant to save the track|
+## `add`
+
+This is fired when the button is clicked.
 
 # Example
 
