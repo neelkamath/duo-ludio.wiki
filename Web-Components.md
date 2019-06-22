@@ -5,7 +5,7 @@ Web components' member variables are only accessible after they have been attach
 - [`add-item`](https://github.com/neelkamath/duo-ludio/wiki/ItemAdder)
 - [`confirm-dialog`](https://github.com/neelkamath/duo-ludio/wiki/ConfirmDialog)
 - [`item-editor`](https://github.com/neelkamath/duo-ludio/wiki/ItemEditor)
-- [`dismissdialog`](https://github.com/neelkamath/duo-ludio/wiki/DismissDialog)
+- [`dismiss-dialog`](https://github.com/neelkamath/duo-ludio/wiki/DismissDialog)
 - [`wave-details`](https://github.com/neelkamath/duo-ludio/wiki/WaveDetails)
 - [`titled-item`](https://github.com/neelkamath/duo-ludio/wiki/TitledItem)
 - [`tab-icon`](https://github.com/neelkamath/duo-ludio/wiki/TabIcon)
