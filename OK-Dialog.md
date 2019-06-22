@@ -20,7 +20,7 @@ This renders the dialog.
 
 |Parameter|Data type|Explanation|Example|
 |---|---|---|---|
-|`message`|`String`|Message|`'Please enter a category name'`|
+|`message`|`String`|Message HTML|`'Please enter a <b>category name</b>'`|
 
 # Example
 
@@ -29,7 +29,7 @@ This renders the dialog.
 <vaadin-button id="submit">Submit</vaadin-button>
 <script>
     document.querySelector('#submit').addEventListener('click', () => {
-        document.querySelector('#dialog').render('Please enter your name.');
+        document.querySelector('#dialog').render('Please enter your <b>name</b>.');
     });
 </script>
 ```
