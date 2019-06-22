@@ -10,7 +10,7 @@
 
 ## `add`
 
-This is fired when an item is to be added. `detail` contains the field's value.
+This is fired when an item is to be added. The event's `detail` key contains the field's value.
 
 # Example
 
