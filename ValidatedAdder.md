@@ -22,13 +22,11 @@ This user-supplied function returns `null` if `name` is valid, and a `String` ex
 |---|---|---|---|
 |`name`|`String`|Item name to be added|`'Meditation'`|
 
-## `handleAdd()`
+# Events
 
-This user-supplied function runs if a valid item name has been added.
+## `add`
 
-|Parameter|Data type|Explanation|Example|
-|---|---|---|---|
-|`name`|`String`|Item name to be added|`'Meditation'`|
+This is fired when a valid item name has been added. The event's `detail` contains the name to be added.
 
 # Example
 
