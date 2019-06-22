@@ -30,11 +30,7 @@ This is fired when the confirm button is clicked.
 # Example
 
 ```html
-<confirm-dialog
-        confirm="Delete"
-        id="dialog"
-        title="Delete?"
->
+<confirm-dialog confirm="Delete" id="dialog" title="Delete?">
     This will permanently delete the photo.
 </confirm-dialog>
 <vaadin-button id="delete">Delete photo</vaadin-button>
