@@ -16,7 +16,7 @@
 
 ## `getInvalidMessage()`
 
-This user-supplied function returns `null` if `name` is valid, and a `String` explaining why it's invalid otherwise.
+This user-supplied function returns `null` if `name` is valid, and a text `String` explaining why it's invalid otherwise.
 
 |Parameter|Data type|Explanation|Example|
 |---|---|---|---|
