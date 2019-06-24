@@ -18,9 +18,9 @@
 
 This renders the dialog.
 
-|Parameter|Data type|Explanation|Example|
-|---|---|---|---|
-|`message`|`String`|Message HTML|`'Please enter a <b>category name</b>'`|
+|Parameter|Data type|Explanation|
+|---|---|---|
+|`child`|`Node`|Child node to render|
 
 # Example
 
