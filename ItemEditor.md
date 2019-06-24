@@ -21,7 +21,7 @@
 
 ## `isInvalid()`
 
-This user-supplied function will decide whether the item's new name is valid. If it's valid, `null` should be returned. Otherwise, a `String` containing the reason for its invalidity should be returned.
+This user-supplied function will decide whether the item's new name is valid. If it's valid, `null` should be returned. Otherwise, a `String` of HTML containing the reason for its invalidity should be returned.
 
 |Parameter|Data type|Explanation|Example|
 |---|---|---|---|
