@@ -5,6 +5,6 @@ Instead of updating `localStorage` directly, use `src/js/storage.js`.
 {
   "Meditation": {
     "Theta_6_Hz_Isochronic_Pulses.mp3"
-  {
+  }
 }
 ```
