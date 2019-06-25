@@ -10,7 +10,7 @@
 
 ## `add`
 
-This is fired after a category is added to persistent storage. The `event`'s `detail` will contain the category's name.
+This is fired after a category has been added to persistent storage. The `event`'s `detail` will contain the category name.
 
 # Example
 
