@@ -1,0 +1,1 @@
+Except for web components (which should be documented in the [wiki](https://github.com/neelkamath/duo-ludio/wiki/Web-Components), documentation comments should be included in the code for all custom functions and classes (i.e., excluding parameterless `constructor`s, `super` methods such as `HTMLElement.connectedCallback()`, etc.).
