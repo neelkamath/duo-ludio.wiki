@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `add-item`
-- JavaScript name: `ItemAdder`
+- JavaScript name: `ItemAdderElement`
 - Path: `src/js/web_components/add_item.js`
 
 # Events
