@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `dialog-button`
-- JavaScript name: `DialogButton`
+- JavaScript name: `DialogButtonElement`
 - Path: `src/js/web_components/dialog_button.js`
 
 # Example
