@@ -4,7 +4,7 @@
 
 - HTML name: `item-editor`
 - JavaScript name: `ItemEditorElement`
-- Path: `src/ts/web_components/item_editor.js`
+- Path: `src/ts/web_components/item_editor.ts`
 
 # Attributes
 
