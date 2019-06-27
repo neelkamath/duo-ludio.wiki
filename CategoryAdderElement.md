@@ -4,7 +4,7 @@
 
 - HTML name: `category-adder`
 - JavaScript name: `CategoryAdderElement`
-- Path: `src/ts/tabs/category_adder.js`
+- Path: `src/ts/tabs/category_adder.ts`
 
 # Events
 
