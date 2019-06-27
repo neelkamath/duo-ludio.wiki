@@ -4,7 +4,7 @@
 
 - HTML name: `tab-icon`
 - JavaScript name: `TabIconElement`
-- Path: `src/ts/web_components/tab_icon.js`
+- Path: `src/ts/web_components/tab_icon.ts`
 
 # Attributes
 
