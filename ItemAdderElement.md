@@ -4,7 +4,7 @@
 
 - HTML name: `add-item`
 - JavaScript name: `ItemAdderElement`
-- Path: `src/js/web_components/add_item.js`
+- Path: `src/ts/web_components/add_item.js`
 
 # Events
 
