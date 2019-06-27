@@ -4,7 +4,7 @@
 
 - HTML name: `titled-item`
 - JavaScript name: `TitledItemElement`
-- Path: `src/ts/web_components/titled_item.js`
+- Path: `src/ts/web_components/titled_item.ts`
 
 # Attributes
 
