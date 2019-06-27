@@ -4,7 +4,7 @@
 
 - HTML name: `validated-adder`
 - JavaScript name: `VadlidatedAdderElement`
-- Path: `src/ts/web_components/validated_adder.js`
+- Path: `src/ts/web_components/validated_adder.ts`
 
 # Attributes
 
