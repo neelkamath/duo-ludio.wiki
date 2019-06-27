@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `category-adder`
-- JavaScript name: `CategoryAdder`
+- JavaScript name: `CategoryAdderElement`
 - Path: `src/js/tabs/category_adder.js`
 
 # Events
