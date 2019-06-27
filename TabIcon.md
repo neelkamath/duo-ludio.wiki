@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `tab-icon`
-- JavaScript name: `TabIcon`
+- JavaScript name: `TabIconElement`
 - Path: `src/js/web_components/tab_icon.js`
 
 # Attributes
