@@ -4,7 +4,7 @@ Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created
 
 - HTML name: `confirm-dialog`
 - JavaScript name: `ConfirmDialogElement`
-- Path: `src/js/web_components/confirm_dialog.js`
+- Path: `src/ts/web_components/confirm_dialog.js`
 
 # Attributes
 
