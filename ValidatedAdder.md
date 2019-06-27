@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `validated-adder`
-- JavaScript name: `VadlidatedAdder`
+- JavaScript name: `VadlidatedAdderElement`
 - Path: `src/js/web_components/validated_adder.js`
 
 # Attributes
