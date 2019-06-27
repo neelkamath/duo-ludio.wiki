@@ -3,7 +3,7 @@ Since Vaadin's confirm dialog component isn't free, `confirm-dialog` was created
 # Metadata
 
 - HTML name: `confirm-dialog`
-- JavaScript name: `ConfirmDialog`
+- JavaScript name: `ConfirmDialogElement`
 - Path: `src/js/web_components/confirm_dialog.js`
 
 # Attributes
