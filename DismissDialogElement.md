@@ -4,7 +4,7 @@
 
 - HTML name: `dismiss-dialog`
 - JavaScript name: `DismissDialogElement`
-- Path: `src/js/web_components/dismiss_dialog.js`
+- Path: `src/ts/web_components/dismiss_dialog.js`
 
 # Attributes
 
