@@ -4,7 +4,7 @@
 
 - HTML name: `track-data`
 - JavaScript name: `TrackDataElement`
-- Path: `src/js/web_components/track_data.js`
+- Path: `src/ts/web_components/track_data.js`
 
 # Attributes
 
