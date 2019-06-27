@@ -4,7 +4,7 @@
 
 - HTML name: `dialog-button`
 - JavaScript name: `DialogButtonElement`
-- Path: `src/ts/web_components/dialog_button.js`
+- Path: `src/ts/web_components/dialog_button.ts`
 
 # Example
 
