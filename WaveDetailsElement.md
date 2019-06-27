@@ -4,7 +4,7 @@
 
 - HTML name: `wave-details`
 - JavaScript name: `WaveDetailsElement`
-- Path: `src/ts/web_components/wave_details.js`
+- Path: `src/ts/web_components/wave_details.ts`
 
 # Attributes
 
