@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `dismiss-dialog`
-- JavaScript name: `DismissDialog`
+- JavaScript name: `DismissDialogElement`
 - Path: `src/js/web_components/dismiss_dialog.js`
 
 # Attributes
