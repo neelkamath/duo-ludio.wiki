@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `titled-item`
-- JavaScript name: `TitledItem`
+- JavaScript name: `TitledItemElement`
 - Path: `src/js/web_components/titled_item.js`
 
 # Attributes
