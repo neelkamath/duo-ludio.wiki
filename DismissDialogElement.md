@@ -20,7 +20,7 @@ This renders the dialog.
 
 |Parameter|Data type|Explanation|
 |---|---|---|
-|`child`|`HTMLElement`|Child node to render|
+|`child`|`HTMLElement`|Child to render|
 
 # Example
 
