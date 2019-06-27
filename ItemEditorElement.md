@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `item-editor`
-- JavaScript name: `ItemEditor`
+- JavaScript name: `ItemEditorElement`
 - Path: `src/js/web_components/item_editor.js`
 
 # Attributes
