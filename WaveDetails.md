@@ -3,7 +3,7 @@
 # Metadata
 
 - HTML name: `wave-details`
-- JavaScript name: `WaveDetails`
+- JavaScript name: `WaveDetailsElement`
 - Path: `src/js/web_components/wave_details.js`
 
 # Attributes
