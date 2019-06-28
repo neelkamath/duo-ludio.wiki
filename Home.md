@@ -18,5 +18,17 @@ Since this project is based off of Material Design, dialog buttons should be mod
 
 [favicon.io](https://favicon.io/favicon-generator/) is used to generate the favicon. When styling the favicon on their site, follow [Vaadin's Material Design specs](https://cdn.vaadin.com/vaadin-material-styles/1.2.0/demo/index.html). This means using the Roboto font family, `#6200ee` text color, and `#fff` background color. After downloading the favicon set from their site, delete all but the Apple Touch icon (`apple-touch-icon`), rename it to `favicon.png`, and save it in the `src` directory.
 
-- [Storage](https://github.com/neelkamath/duo-ludio/wiki/Storage)
-- [Web Components](https://github.com/neelkamath/duo-ludio/wiki/Web-Components)
+# Storage
+
+Instead of updating `localStorage` directly, use `src/js/storage.js`.
+
+`localStorage` is used to persist data. It contains a single item, `categories`, which contains the user's binaural beats collection. Each key is the name of a category (e.g., `Meditation`). Each value is an `array` of `string`s denoting the names of tracks. Track names correspond to tracks in the directory `src/binaural_beats/tracks`. An example is shown below.
+```json
+{
+  "Meditation": [
+    "Theta_6_Hz_Isochronic_Pulses.mp3"
+  ]
+}
+```
+
+# Web Components
