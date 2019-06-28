@@ -1,3 +1,0 @@
-The Material Design spec is not to be followed strictly, but as a guideline. 
-
-Since this project is based off of Material Design, dialog buttons should be modelled after their [specs](https://www.material.io/design/components/dialogs.html). However, Vaadin Components do no follow this, and hence custom styling must be applied. You should use the CSS class `.dialog-button` present in `src/style.css` when creating dialogs containing buttons. For custom web components which require such styling inlined as their performance would suffer otherwise, the class's styling may be inlined by copy-paste-modifying this ready-made class's CSS.
