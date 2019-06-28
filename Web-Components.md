@@ -21,7 +21,7 @@ When using TypeDoc to document web components, use the custom `@attribute` field
 
 Mandatory attribute documentation example:
 ```
-@attribute aria-label (mandatory) ARIA label (e.g., `Confirm deleting category Meditation`)
+@attribute aria-label (required) ARIA label (e.g., `Confirm deleting category Meditation`)
 ```
 Optional attribute documentation example:
 ```
