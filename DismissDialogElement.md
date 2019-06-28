@@ -1,4 +1,4 @@
-`ok-dialog` is for dialogs requiring no buttons.
+`dismiss-dialog` is for dialogs requiring no buttons.
 
 # Metadata
 
